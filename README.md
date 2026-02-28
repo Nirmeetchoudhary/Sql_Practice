@@ -8,15 +8,25 @@ Microsoft SQL Server (SSMS)
 🧾 Table Name
 Cap_india.dbo.capes_india
 📌 Dataset Columns
+
 order_id
+
 order_date
+
 customer_name
+
 device_model
+
 skin_texture
+
 quantity
+
 unit_price
+
 discount_pct
+
 total_price
+
 city
 
 ```sql
