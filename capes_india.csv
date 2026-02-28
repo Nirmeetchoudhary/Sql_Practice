@@ -1,0 +1,1001 @@
+order_id,order_date,customer_name,device_model,skin_texture,quantity,unit_price,discount_pct,total_price,city
+1,12/6/2025,Jaquelin Fairbank,Samsung S24,Stone,1,992,8,912.64,Couço
+2,2/10/2025,Nelly McGenis,MacBook Air M2,Leather,3,952,19,2313.36,Schœlcher
+3,3/13/2024,Claudian Ovitz,OnePlus 12,Carbon Fiber,2,553,14,951.16,Taclobo
+4,1/2/2025,Darice Rogeron,PS5,Carbon Fiber,1,977,8,898.84,Arroio do Meio
+5,8/28/2024,Isador Mattys,MacBook Air M2,Leather,1,562,17,466.46,Asaita
+6,5/11/2025,Doloritas Casier,iPhone 15,Matte Black,1,683,8,628.36,Wabana
+7,1/26/2024,Randa Shurey,Samsung S24,Carbon Fiber,1,1178,9,1071.98,Caucasia
+8,8/24/2024,Kamila Danbrook,PS5,Carbon Fiber,3,1046,7,2918.34,Basen
+9,4/20/2024,Ashly Gabits,OnePlus 12,Wood,1,764,2,748.72,Batambak
+10,7/15/2024,Philippe Malbon,iPhone 15,Matte Black,2,695,13,1209.3,Serdobsk
+11,6/27/2025,Sharai Huckerby,iPhone 14,Stone,2,834,4,1601.28,Agoo
+12,8/31/2025,Ritchie Crossgrove,iPhone 15,Marble,3,914,13,2385.54,Telagasari
+13,5/1/2025,Stephana Peaddie,OnePlus 12,Wood,3,526,8,1451.76,Sudogda
+14,8/13/2025,Garald Romme,PS5,Wood,1,636,2,623.28,Bi’r al Ḩufayy
+15,2/21/2026,Darcee Curtin,iPhone 15,Leather,1,1175,8,1081,Río Hondo
+16,4/12/2025,Nap Conahy,iPhone 14,Marble,3,554,12,1462.56,Tikiw
+17,4/24/2024,Delia Shorbrook,OnePlus 12,Leather,1,1159,9,1054.69,Triolet
+18,7/13/2025,Simonette Jarad,iPhone 15,Stone,1,617,19,499.77,Leworook
+19,11/2/2024,Addy Benstead,Samsung S24,Wood,2,1050,9,1911,Morropón
+20,8/19/2025,Ophelie Goldup,PS5,Stone,3,1107,15,2822.85,Sinamar
+21,5/29/2025,Noellyn Cadell,OnePlus 12,Wood,1,773,16,649.32,Kamień Pomorski
+22,1/18/2026,Dodie Joel,PS5,Stone,3,1046,1,3106.62,Shangchewan
+23,2/8/2024,Marietta Le Noir,Samsung S24,Wood,2,847,0,1694,Ziftá
+24,5/3/2024,Mersey Swinney,iPhone 14,Carbon Fiber,3,945,19,2296.35,La Esperanza
+25,7/10/2024,Andre Dolphin,MacBook Air M2,Matte Black,1,1169,20,935.2,Dal’neye Konstantinovo
+26,5/31/2024,Gertrud Kelmere,iPhone 15,Leather,2,1182,17,1962.12,Antipolo
+27,2/24/2025,Lin Stittle,Samsung S24,Wood,1,515,1,509.85,Palmdale
+28,2/6/2026,Yard Allmen,OnePlus 12,Leather,3,602,15,1535.1,Weiqi
+29,8/11/2024,Lorianna Lennox,OnePlus 12,Wood,2,1107,1,2191.86,Dukuhtengah
+30,8/8/2025,Cherey Wildgoose,iPhone 15,Leather,2,903,1,1787.94,Changning
+31,3/8/2025,Marcy Osbourn,OnePlus 12,Wood,2,923,10,1661.4,Jialai
+32,7/18/2024,Angel Ortas,iPhone 15,Stone,1,885,13,769.95,Fengqiao
+33,10/27/2025,Jemie Olyfat,iPhone 14,Wood,1,830,1,821.7,Cosmópolis
+34,12/7/2024,Joscelin Barstowk,iPhone 15,Stone,2,1082,17,1796.12,Černožice
+35,5/3/2024,Lynne Strike,PS5,Marble,3,659,13,1719.99,Kunów
+36,1/28/2026,Elga Truce,PS5,Stone,1,1159,17,961.97,Kyela
+37,8/9/2024,Sol Gilluley,iPhone 14,Leather,2,628,13,1092.72,Qingshui
+38,5/22/2025,Dorothy Gindghill,Samsung S24,Stone,2,1033,14,1776.76,Melgar
+39,5/11/2025,Joey Milesap,iPhone 14,Matte Black,1,611,15,519.35,Alcáçovas
+40,4/23/2024,Adelind Folli,OnePlus 12,Leather,2,1175,1,2326.5,Orodara
+41,5/17/2024,Karolina Pepper,OnePlus 12,Carbon Fiber,2,1036,4,1989.12,Jingchuan
+42,1/7/2024,Duffy MacGillacolm,PS5,Marble,3,771,11,2058.57,Zhukeng
+43,1/20/2026,Wilfred Embery,iPhone 15,Leather,3,811,0,2433,Bang Bo
+44,4/10/2025,Arleyne Miguel,iPhone 14,Carbon Fiber,2,714,15,1213.8,Taman
+45,12/8/2024,Kaycee Morgue,MacBook Air M2,Wood,3,940,19,2284.2,Isu
+46,4/8/2024,Colline Crippin,iPhone 14,Wood,3,663,4,1909.44,Xibin
+47,3/18/2024,Fanchette Basilotta,OnePlus 12,Matte Black,1,1078,1,1067.22,Dukay
+48,12/2/2025,Kaine Benstead,iPhone 14,Marble,1,954,14,820.44,Mwense
+49,10/7/2025,Currey Domanek,iPhone 14,Marble,1,721,6,677.74,Idi Rayeuk
+50,2/22/2025,Romola Jones,Samsung S24,Leather,1,779,4,747.84,Dongguang
+51,1/18/2025,Yoshiko Adlam,iPhone 15,Marble,2,613,16,1029.84,Rozkishne
+52,10/13/2024,Eileen Applewhaite,PS5,Wood,1,769,14,661.34,Wangunjaya
+53,6/17/2024,Trace Schleswig-Holstein,Samsung S24,Leather,2,519,20,830.4,Qiqian
+54,7/19/2024,Amalle Ridgley,OnePlus 12,Carbon Fiber,3,517,11,1380.39,Palangue
+55,2/22/2024,Horatio Bittlestone,iPhone 15,Marble,1,763,17,633.29,Kyriáki
+56,2/18/2026,Reg Northley,iPhone 14,Leather,3,959,7,2675.61,Zhelin
+57,3/26/2024,Jobey Seaborn,iPhone 15,Leather,3,850,10,2295,Gambarjati
+58,10/24/2025,Wiatt Whiten,iPhone 14,Carbon Fiber,2,630,16,1058.4,Ciudad Tecún Umán
+59,5/5/2024,Gale Kime,iPhone 15,Stone,1,526,20,420.8,Mulawato
+60,3/12/2025,Corabelle Pickvance,PS5,Leather,2,928,2,1818.88,Sikur
+61,7/6/2024,Lil Banford,iPhone 15,Wood,2,846,5,1607.4,Batiano
+62,9/5/2025,Gui Crayton,Samsung S24,Leather,1,835,17,693.05,Lunen
+63,7/10/2025,Sadye Kleinerman,PS5,Leather,3,993,15,2532.15,Chipoka
+64,1/8/2024,Alidia Yousef,iPhone 15,Marble,1,955,20,764,Yongxing
+65,12/7/2025,Cindra Tander,MacBook Air M2,Wood,2,997,8,1834.48,Sertolovo
+66,8/4/2024,Cornelius Caban,MacBook Air M2,Marble,2,876,12,1541.76,Sísion
+67,10/19/2025,Teodoor Bowne,iPhone 15,Leather,2,650,5,1235,Неготино
+68,3/31/2025,Calhoun Melloy,iPhone 15,Carbon Fiber,3,532,5,1516.2,Pérez
+69,7/4/2024,Gladys Kittel,iPhone 14,Carbon Fiber,2,953,3,1848.82,Havířov
+70,10/14/2025,Stephenie Bracco,iPhone 14,Marble,1,785,7,730.05,Aborlan
+71,3/5/2025,Ruy Stodit,PS5,Marble,3,918,1,2726.46,Xingnong
+72,4/30/2024,Edythe Walstow,iPhone 14,Marble,2,601,1,1189.98,Novaya Tavolzhanka
+73,12/25/2025,Merle Webborn,OnePlus 12,Marble,2,902,5,1713.8,Huangjin
+74,5/24/2024,Shalne Flageul,Samsung S24,Leather,3,986,2,2898.84,Kastsyukovichy
+75,7/30/2025,Towney Caneo,OnePlus 12,Marble,2,1089,3,2112.66,Tarikolot
+76,2/4/2026,Jeno Aumerle,MacBook Air M2,Wood,2,973,15,1654.1,Séléa
+77,1/9/2024,Agnesse McReidy,iPhone 14,Carbon Fiber,3,571,16,1438.92,Little Rock
+78,2/6/2025,Stephanus Bettridge,iPhone 15,Wood,2,765,16,1285.2,Heemstede
+79,7/4/2025,Lawry Gossan,iPhone 15,Leather,1,880,18,721.6,Balingueo
+80,12/23/2024,Ignatius Lynch,iPhone 15,Marble,2,1141,2,2236.36,Lamam
+81,7/1/2024,Karita Dillestone,iPhone 14,Matte Black,1,1111,19,899.91,Karano
+82,11/18/2025,Leopold Garrigan,iPhone 15,Stone,1,1038,4,996.48,Moch
+83,4/9/2025,Reese Dudgeon,iPhone 15,Stone,3,823,12,2172.72,Babakantonggoh
+84,4/17/2025,Missy Divall,iPhone 14,Matte Black,1,800,4,768,Chorotis
+85,12/30/2025,Gilbertine Barracks,PS5,Marble,2,676,1,1338.48,Sann
+86,12/4/2025,Indira Battyll,PS5,Stone,2,515,12,906.4,Yihe
+87,12/11/2024,Yetta Tupman,iPhone 15,Stone,1,557,0,557,Ducheng
+88,12/23/2024,Hobey Petzold,OnePlus 12,Carbon Fiber,1,844,1,835.56,Aylmer
+89,5/27/2024,Merrile Culshaw,iPhone 15,Marble,3,1189,1,3531.33,Xiangcheng
+90,2/29/2024,Luelle Grievson,Samsung S24,Marble,1,1064,17,883.12,Yamazakichō-nakabirose
+91,5/24/2025,Gus Habden,Samsung S24,Leather,3,1019,15,2598.45,Tanushimarumachi-toyoki
+92,11/5/2024,Peri Benko,Samsung S24,Wood,3,806,6,2272.92,Bumba
+93,8/24/2024,Edeline Robker,iPhone 15,Marble,2,806,6,1515.28,Nanhu
+94,1/29/2024,Emilia Sexcey,MacBook Air M2,Leather,1,585,20,468,Dampit
+95,2/17/2024,Reeba Semered,PS5,Matte Black,2,631,1,1249.38,Jiebu
+96,12/4/2025,Dorian Oddey,MacBook Air M2,Wood,3,629,0,1887,Fukuchiyama
+97,5/29/2025,Moses Corry,iPhone 14,Marble,2,1067,3,2069.98,Sahline
+98,9/20/2025,Belita Fallows,iPhone 14,Carbon Fiber,1,907,6,852.58,Hunkuyi
+99,10/19/2024,Boot Lafay,PS5,Stone,2,1194,17,1982.04,Taungdwingyi
+100,5/18/2025,West Robeiro,iPhone 14,Wood,3,764,10,2062.8,Santos Evos
+101,9/12/2024,Cassondra Norrington,MacBook Air M2,Marble,1,819,6,769.86,Cariamanga
+102,4/21/2025,Dina Bannell,Samsung S24,Stone,3,820,8,2263.2,Muang Sam Sip
+103,9/23/2024,Torrie Dawtry,MacBook Air M2,Marble,3,1174,5,3345.9,Padangtepung
+104,7/29/2025,Susanne Caddie,OnePlus 12,Marble,2,903,2,1769.88,Novikovo
+105,2/5/2025,Dav Sagrott,iPhone 15,Carbon Fiber,1,910,4,873.6,Damatou
+106,8/24/2024,Ware Ree,iPhone 15,Stone,2,903,20,1444.8,Mazha
+107,8/22/2024,Ursola Pinckney,iPhone 14,Carbon Fiber,2,677,11,1205.06,Raciążek
+108,10/22/2024,Tish Ruter,iPhone 14,Matte Black,1,992,13,863.04,Desa Wetan Ciakar
+109,2/1/2024,Noami Tretwell,OnePlus 12,Wood,1,599,20,479.2,Saint-Maurice
+110,1/12/2025,Shawn Snashall,iPhone 15,Carbon Fiber,2,880,13,1531.2,Mandaluyong City
+111,1/19/2026,Virgil Morrallee,PS5,Stone,2,644,11,1146.32,Shahe
+112,1/6/2024,Margaretta Aubert,iPhone 14,Stone,3,552,5,1573.2,Xinfengjie
+113,1/8/2024,Darrick Schulz,MacBook Air M2,Matte Black,2,868,3,1683.92,Úštěk
+114,12/14/2024,Hamil Berks,MacBook Air M2,Wood,3,986,17,2455.14,Newport Beach
+115,12/1/2024,Aime Zuppa,Samsung S24,Leather,2,1159,8,2132.56,Burgaltay
+116,5/2/2025,Dorree Binfield,iPhone 14,Marble,2,595,18,975.8,Takāb
+117,10/21/2024,Valerye Oag,iPhone 15,Stone,2,862,13,1499.88,Wangtai
+118,7/26/2025,Sondra Corwood,iPhone 14,Marble,1,1157,19,937.17,Gonzalo Pizarro
+119,6/9/2025,Randy Hembrow,OnePlus 12,Wood,3,986,20,2366.4,Shaoyang
+120,9/14/2025,Reggy Emor,iPhone 15,Wood,3,1017,1,3020.49,Wantou
+121,2/21/2025,Gaylord Paulillo,iPhone 15,Stone,2,554,8,1019.36,Yinping
+122,2/1/2026,Myrtia Pordall,Samsung S24,Marble,1,549,20,439.2,Yuyangguan
+123,4/6/2024,Anatollo Ivey,iPhone 15,Leather,3,828,8,2285.28,Setaka
+124,1/19/2025,Kinna Pardoe,OnePlus 12,Leather,3,559,11,1492.53,Karanggintung
+125,10/5/2024,Waverly Cowup,PS5,Stone,2,924,8,1700.16,Kaum Kaler
+126,8/14/2025,Bobbee Temblett,OnePlus 12,Stone,1,1003,0,1003,Quetta
+127,1/22/2026,Rhianon Monini,iPhone 15,Matte Black,2,1013,1,2005.74,Nürnberg
+128,2/8/2025,Juliane Baldocci,OnePlus 12,Carbon Fiber,2,517,0,1034,Pasar Kulon
+129,1/17/2025,Karylin Bolderoe,Samsung S24,Marble,2,907,6,1705.16,Yangdun
+130,8/22/2025,Aeriel Kelk,MacBook Air M2,Leather,3,1178,3,3427.98,Luzhai
+131,1/28/2026,Benny Seacroft,OnePlus 12,Carbon Fiber,3,1192,12,3146.88,Douala
+132,4/17/2025,Marjie Malitrott,iPhone 15,Stone,1,904,17,750.32,Macklin
+133,2/29/2024,Janel Kerbey,PS5,Matte Black,2,1002,16,1683.36,Wąpielsk
+134,8/1/2025,Geneva Milham,MacBook Air M2,Marble,2,915,4,1756.8,Diwopu
+135,4/7/2024,Tremaine Perview,iPhone 15,Leather,1,528,2,517.44,Lleida
+136,12/18/2025,Anne-marie Rawstron,iPhone 15,Wood,2,1195,3,2318.3,Haocun
+137,2/1/2025,Amata Novotna,iPhone 15,Wood,3,792,6,2233.44,Brive-la-Gaillarde
+138,4/7/2024,Yasmin Lacky,PS5,Wood,3,997,4,2871.36,Guandu
+139,8/7/2025,Nollie Probet,OnePlus 12,Matte Black,2,1079,13,1877.46,Brescia
+140,2/6/2026,Rabbi Treske,iPhone 15,Leather,2,1189,3,2306.66,Libertador General San Martín
+141,4/9/2024,Illa Labes,Samsung S24,Leather,1,653,16,548.52,Sumbersari Wetan
+142,2/22/2025,Allys Coller,MacBook Air M2,Leather,2,1029,3,1996.26,Chełmiec
+143,5/31/2024,Isidore Aikenhead,Samsung S24,Wood,1,829,19,671.49,La Montañita
+144,3/17/2025,Allen Urian,OnePlus 12,Stone,2,853,2,1671.88,Suishan
+145,6/21/2025,Petronille Simmon,iPhone 14,Stone,1,972,13,845.64,Shibirghān
+146,10/23/2025,Reynold Jillis,PS5,Carbon Fiber,2,917,2,1797.32,Liješnica
+147,1/10/2026,Tedi Brockherst,OnePlus 12,Marble,3,772,7,2153.88,Toulouse
+148,3/11/2024,Marya Leonarde,iPhone 14,Stone,3,1161,3,3378.51,Nancy
+149,9/4/2024,Leonid Cote,iPhone 15,Leather,3,767,2,2254.98,Gaobeijie
+150,10/22/2024,Dorie Lambertz,OnePlus 12,Carbon Fiber,3,922,12,2434.08,Dalududalu
+151,6/28/2025,Corey Hazelhurst,OnePlus 12,Marble,1,938,2,919.24,Tsuyama
+152,8/11/2025,Karil Rooze,Samsung S24,Carbon Fiber,2,815,3,1581.1,Ngujung
+153,4/2/2025,Beverie Szymanzyk,Samsung S24,Marble,2,619,15,1052.3,Kinna
+154,5/20/2024,Harris McReynolds,PS5,Matte Black,3,829,5,2362.65,Namling
+155,8/27/2024,Alessandra Gladdin,PS5,Wood,2,1109,18,1818.76,Sanok
+156,1/7/2024,Burt Huygen,iPhone 15,Matte Black,3,970,2,2851.8,Tshaneni
+157,9/11/2025,Brewster Le Blond,PS5,Wood,1,524,9,476.84,Kensington
+158,1/15/2026,Sky Le Grove,iPhone 15,Marble,1,892,9,811.72,Dao
+159,10/15/2025,Cullan Farleigh,OnePlus 12,Matte Black,2,989,11,1760.42,Желино
+160,4/30/2025,Lishe Cannavan,Samsung S24,Wood,1,631,14,542.66,Huayllabamba
+161,8/8/2025,Murdock Gillhespy,PS5,Marble,1,1105,7,1027.65,Zaysan
+162,2/19/2024,Siana Leask,Samsung S24,Stone,2,864,9,1572.48,Madalena
+163,1/23/2026,Mandel Bartolomeotti,iPhone 14,Stone,3,931,5,2653.35,Cuozhou
+164,6/25/2025,Robby Usmar,iPhone 14,Matte Black,2,866,18,1420.24,Nong Yai
+165,4/11/2024,Marigold Pudge,iPhone 14,Wood,3,739,2,2172.66,Tawala
+166,6/14/2024,Noah Foulger,iPhone 14,Matte Black,1,762,10,685.8,Oxford
+167,9/11/2025,Ardys Melton,MacBook Air M2,Wood,3,1183,7,3300.57,Nierumai
+168,2/3/2024,Marguerite Alexsandrowicz,iPhone 14,Matte Black,1,1132,16,950.88,Karlstad
+169,7/6/2025,Tadd Benettelli,OnePlus 12,Marble,2,500,4,960,Rana
+170,12/16/2025,Nanci Prescott,Samsung S24,Stone,2,826,18,1354.64,Dayin
+171,2/6/2026,Jenna Goodburn,OnePlus 12,Marble,2,936,8,1722.24,Santo Antônio do Monte
+172,6/30/2024,Bren Radsdale,MacBook Air M2,Leather,1,1143,13,994.41,Sarangmeduro
+173,5/24/2024,Estrellita Beney,PS5,Wood,3,870,13,2270.7,Lipka
+174,1/11/2026,Ham Frankis,PS5,Stone,2,731,0,1462,Hanyuan
+175,7/14/2025,Keen Grimolbie,Samsung S24,Leather,1,897,16,753.48,Drawsko Pomorskie
+176,4/26/2024,Nani Cavil,Samsung S24,Stone,1,708,20,566.4,Sérifos
+177,2/18/2026,Gloriana Horsburgh,iPhone 14,Matte Black,3,548,2,1611.12,Xingcheng
+178,2/25/2024,Chickie Oehm,iPhone 14,Carbon Fiber,1,931,4,893.76,Bājitpur
+179,12/11/2024,Byram Johansson,MacBook Air M2,Matte Black,2,865,3,1678.1,Karlskrona
+180,2/10/2025,Karola Overstone,iPhone 14,Carbon Fiber,1,1031,9,938.21,Rayevskaya
+181,8/19/2024,Winny Manus,iPhone 15,Leather,3,564,8,1556.64,Nalsian Norte
+182,5/20/2024,Aviva Southworth,OnePlus 12,Carbon Fiber,1,1013,18,830.66,Tambopata
+183,11/3/2025,Kelwin Dealtry,OnePlus 12,Stone,2,925,16,1554,Pirassununga
+184,6/10/2024,Rainer Stickins,Samsung S24,Matte Black,3,791,1,2349.27,Kenyau
+185,2/10/2025,Vito Spikings,PS5,Wood,1,551,17,457.33,Kakaek
+186,5/20/2024,Mayer Adamovsky,iPhone 14,Stone,1,518,7,481.74,Trompsburg
+187,4/20/2024,Gamaliel Stefanovic,iPhone 14,Matte Black,1,592,2,580.16,Pavlovskiy Posad
+188,4/18/2025,Gerik Rosin,Samsung S24,Stone,1,781,15,663.85,Lille
+189,5/18/2025,Kaitlynn Harbisher,iPhone 14,Leather,2,947,14,1628.84,Guihulñgan
+190,1/15/2024,Linzy Champerlen,Samsung S24,Stone,3,776,3,2258.16,Mengzhai
+191,3/3/2025,Babs Falck,Samsung S24,Marble,3,923,5,2630.55,Molave
+192,4/3/2025,Loren Scamp,OnePlus 12,Carbon Fiber,3,591,6,1666.62,Dongkeng
+193,8/17/2025,Neill Breeds,OnePlus 12,Wood,1,1114,12,980.32,Dunhou
+194,5/9/2025,Prudence Clowsley,OnePlus 12,Carbon Fiber,1,549,15,466.65,Drayton Valley
+195,3/28/2024,Ekaterina Scrauniage,OnePlus 12,Marble,3,737,17,1835.13,Ikaalinen
+196,6/21/2025,Berk Abelov,PS5,Marble,2,1166,4,2238.72,Barlinek
+197,12/26/2025,Amelita Proudlove,MacBook Air M2,Leather,2,991,10,1783.8,Rinconada
+198,9/15/2025,Natale Abbitt,iPhone 15,Wood,2,559,3,1084.46,Ruyigi
+199,6/16/2025,Winny Nisbet,Samsung S24,Carbon Fiber,2,573,16,962.64,Fengcheng
+200,1/7/2024,Anitra Force,iPhone 15,Carbon Fiber,1,571,20,456.8,Haymā’
+201,12/21/2025,Oran Megroff,iPhone 14,Marble,2,1009,4,1937.28,Taldykorgan
+202,6/29/2024,Marj Test,Samsung S24,Stone,2,1094,9,1991.08,Bontang
+203,5/30/2024,Murielle Timoney,OnePlus 12,Carbon Fiber,2,691,3,1340.54,Sionogan
+204,8/18/2024,Anallese Eddisford,iPhone 15,Marble,3,975,16,2457,Tambura
+205,11/13/2024,Eugenius Twentyman,OnePlus 12,Matte Black,3,866,12,2286.24,Gujrāt
+206,10/4/2025,Claudie Mattingson,MacBook Air M2,Stone,1,759,0,759,Banjar Tengah
+207,1/9/2024,Theo Swedeland,iPhone 14,Marble,1,678,9,616.98,São Mateus do Sul
+208,6/26/2025,Jayne McKillop,iPhone 15,Matte Black,2,1000,13,1740,Rancapeundey
+209,7/25/2025,Edeline Delagua,iPhone 14,Leather,2,1128,15,1917.6,Montenegro
+210,4/27/2024,Sasha Ivain,PS5,Marble,2,531,14,913.32,São Sebastião do Caí
+211,12/3/2024,Ritchie Suggate,iPhone 14,Stone,1,1115,15,947.75,San Bernardino
+212,11/17/2024,Stella Garwell,iPhone 14,Leather,3,654,19,1589.22,Jadowniki Mokre
+213,7/1/2024,Siana Summerlee,MacBook Air M2,Carbon Fiber,2,1104,3,2141.76,Czudec
+214,8/20/2025,Aloisia Ruscoe,PS5,Carbon Fiber,3,849,7,2368.71,Matanza
+215,2/5/2024,Brent Weatherhead,OnePlus 12,Wood,2,922,17,1530.52,Sindangheula
+216,1/21/2026,Moselle Kennan,iPhone 14,Leather,1,1120,5,1064,Rimbo
+217,8/11/2025,Shelley Basnall,OnePlus 12,Leather,2,683,20,1092.8,Kerep Wetan
+218,2/26/2024,Jason Thackham,iPhone 14,Carbon Fiber,2,564,14,970.08,Obigarm
+219,7/22/2024,Ardenia Huegett,MacBook Air M2,Stone,2,598,15,1016.6,Cimaung Kidul
+220,11/11/2024,Trefor Humble,iPhone 15,Leather,1,1181,15,1003.85,Nanhuang
+221,12/16/2025,Dulsea Barney,Samsung S24,Wood,3,1010,18,2484.6,Al ‘Azīzīyah
+222,4/23/2024,Berta McCurt,Samsung S24,Carbon Fiber,3,700,8,1932,Zhuxi
+223,9/24/2024,Carmen Latek,iPhone 15,Wood,1,783,8,720.36,Cisagu
+224,4/24/2025,Floria Zimmer,Samsung S24,Wood,1,880,8,809.6,Junshan
+225,9/26/2024,Rianon Allum,iPhone 14,Carbon Fiber,1,699,13,608.13,San Juan
+226,5/2/2025,Shirley Patzelt,Samsung S24,Matte Black,3,1054,2,3098.76,San Miguel
+227,5/23/2024,Ev Niese,iPhone 15,Leather,3,687,5,1957.95,Vale de Madeiros
+228,8/6/2024,Sibylla Buckner,PS5,Matte Black,1,1024,11,911.36,Kot Sultan
+229,10/11/2024,Ban Wreath,Samsung S24,Wood,2,801,7,1489.86,Nizhneivkino
+230,4/11/2024,Layne De Bernardi,Samsung S24,Matte Black,1,789,16,662.76,Sūrāb
+231,3/29/2024,Ellsworth Mease,OnePlus 12,Marble,3,978,18,2405.88,Gutang
+232,2/13/2026,Jocko Shearsby,Samsung S24,Leather,3,765,17,1904.85,Latacunga
+233,5/26/2024,Zaneta Lansdown,Samsung S24,Leather,1,1186,19,960.66,Talun
+234,2/14/2024,Hansiain Verner,Samsung S24,Leather,3,1139,0,3417,Merke
+235,8/27/2024,Carole Cloutt,OnePlus 12,Marble,2,518,16,870.24,Farranacoush
+236,9/19/2025,Thorn Matura,iPhone 14,Stone,1,1189,13,1034.43,Tapakrejo
+237,3/6/2024,Uriah Meadus,OnePlus 12,Leather,3,603,18,1483.38,Giv'on HaHadasha
+238,3/4/2025,Ignazio Cordie,OnePlus 12,Leather,3,1085,15,2766.75,Guayaquil
+239,1/30/2025,Brooke Mein,OnePlus 12,Wood,1,561,19,454.41,Chinhoyi
+240,8/2/2024,Grantham Suter,iPhone 15,Carbon Fiber,3,784,1,2328.48,Parigi
+241,5/15/2024,Edy Beadell,iPhone 14,Wood,1,993,2,973.14,Bilqās
+242,2/14/2024,Carissa Brauner,PS5,Matte Black,1,585,3,567.45,Esperanza
+243,3/13/2024,Rafaelita Harnott,OnePlus 12,Wood,3,1039,12,2742.96,Manding
+244,9/5/2025,Zitella Thew,iPhone 15,Matte Black,2,733,13,1275.42,Sanli
+245,5/12/2024,Maren Banting,Samsung S24,Marble,3,738,15,1881.9,Krasnogorsk
+246,3/13/2025,Bar Fairham,iPhone 15,Marble,2,841,9,1530.62,Potchefstroom
+247,3/1/2024,Luise Crichmer,iPhone 14,Wood,1,802,11,713.78,Puputan
+248,11/5/2025,Andonis Touret,OnePlus 12,Carbon Fiber,2,515,17,854.9,Géfyra
+249,9/1/2025,Shelden Edgworth,iPhone 14,Wood,1,1050,11,934.5,Rogongon
+250,1/26/2025,Aile Pottberry,OnePlus 12,Matte Black,1,653,10,587.7,Kota Kinabalu
+251,6/20/2024,Averil Sandercroft,iPhone 15,Marble,2,1054,5,2002.6,Jiahe
+252,4/14/2025,Fern Labbet,iPhone 14,Wood,2,1100,16,1848,Ngori
+253,7/27/2024,Octavia Fairhall,iPhone 15,Stone,3,800,5,2280,Ribamar
+254,10/11/2024,Josh Meanwell,MacBook Air M2,Carbon Fiber,3,1059,19,2573.37,Wa’eryi
+255,12/4/2024,Jared Merlin,MacBook Air M2,Wood,3,1157,0,3471,Aix-en-Provence
+256,2/20/2024,Martguerita Devigne,PS5,Matte Black,1,925,15,786.25,Kangān
+257,2/21/2025,Zonnya Jaquest,MacBook Air M2,Matte Black,1,1168,14,1004.48,Puan Selatan
+258,5/26/2025,Othello Michel,OnePlus 12,Carbon Fiber,3,716,2,2105.04,Kyegegwa
+259,12/23/2024,Harold Jimson,iPhone 15,Carbon Fiber,1,1055,18,865.1,Contramaestre
+260,8/28/2024,Yehudit Dunbleton,MacBook Air M2,Carbon Fiber,2,605,4,1161.6,Gýtheio
+261,6/22/2024,Roarke Summerfield,OnePlus 12,Marble,3,879,14,2267.82,Banjar Bias
+262,2/23/2025,Arne Garnett,MacBook Air M2,Wood,1,521,11,463.69,Berlin
+263,11/27/2024,Todd Korb,Samsung S24,Stone,2,746,12,1312.96,Waco
+264,10/29/2024,Dehlia Allday,OnePlus 12,Marble,1,1192,7,1108.56,Heimahe
+265,11/15/2025,Paola Novik,Samsung S24,Matte Black,2,545,0,1090,Vyškov
+266,4/11/2025,Griffin Doggett,iPhone 14,Marble,2,717,14,1233.24,Yiyang
+267,5/21/2025,Georgette Hanning,iPhone 14,Leather,3,1195,2,3513.3,Miłakowo
+268,8/18/2024,Marcello Crump,iPhone 15,Wood,2,1084,14,1864.48,Tawau
+269,3/25/2025,Dominick Waszkiewicz,iPhone 14,Carbon Fiber,1,1047,6,984.18,Randegan
+270,6/4/2025,Adam Schulze,OnePlus 12,Marble,2,755,18,1238.2,Orange Farm
+271,10/31/2024,Rossie Mapes,iPhone 15,Matte Black,3,771,15,1966.05,Hedong
+272,12/21/2024,Lyssa MacCallam,Samsung S24,Marble,1,637,6,598.78,Chicago
+273,3/29/2024,Faber Aleksahkin,Samsung S24,Carbon Fiber,3,1193,0,3579,Haifa
+274,8/19/2024,Tamarra Sprulls,PS5,Matte Black,3,1049,15,2674.95,Mundolsheim
+275,8/9/2024,Nicki Shimuk,iPhone 15,Leather,2,714,8,1313.76,Bochov
+276,7/8/2025,Kaye Lombardo,MacBook Air M2,Leather,3,789,11,2106.63,Biao
+277,12/30/2025,Faye Flemming,iPhone 15,Wood,2,763,0,1526,Makata
+278,4/21/2024,Rafaelia Overland,iPhone 14,Matte Black,3,763,19,1854.09,Gustavia
+279,11/14/2024,Rose Swansborough,OnePlus 12,Leather,2,1161,8,2136.24,Krutaya Gorka
+280,6/23/2025,Weylin Sowden,Samsung S24,Stone,3,951,9,2596.23,Muaralembu
+281,3/27/2024,Aggy Chantree,OnePlus 12,Carbon Fiber,1,845,6,794.3,Sunzhuang
+282,6/16/2025,Shadow Cridland,MacBook Air M2,Marble,2,995,1,1970.1,Moroto
+283,2/16/2024,Linn Greystock,iPhone 14,Carbon Fiber,1,1051,4,1008.96,Amgalang
+284,1/19/2024,Layne Collyer,OnePlus 12,Wood,1,577,7,536.61,Puerto Alto
+285,4/21/2025,Hyatt Farmiloe,iPhone 14,Marble,1,1087,0,1087,København
+286,5/6/2024,Garwood Trevillion,Samsung S24,Marble,2,501,12,881.76,Linshi
+287,9/13/2024,Deeanne Sodeau,OnePlus 12,Carbon Fiber,2,600,11,1068,Saint-Pierre
+288,1/16/2024,Portie Woolger,OnePlus 12,Stone,1,811,9,738.01,Almere Stad
+289,10/1/2024,Remy Wildman,PS5,Marble,3,588,4,1693.44,Staromyshastovskaya
+290,11/9/2025,Gustavus Greenlees,iPhone 15,Marble,1,1172,1,1160.28,Likhovskoy
+291,12/10/2025,Vasilis Armand,MacBook Air M2,Wood,2,1087,17,1804.42,Karangpao
+292,2/14/2026,Henrie Youens,iPhone 14,Wood,2,1195,13,2079.3,Jincun
+293,10/5/2024,Nataniel Dowty,PS5,Matte Black,3,734,5,2091.9,Tirah
+294,11/21/2024,Malva Stoyle,iPhone 14,Matte Black,3,720,3,2095.2,Mesa
+295,6/27/2024,Giana Farnham,MacBook Air M2,Carbon Fiber,1,547,1,541.53,Qilin
+296,3/28/2024,Lorenzo Simon,PS5,Matte Black,1,1047,7,973.71,Mercedes
+297,12/1/2025,Briano Pelcheur,iPhone 15,Carbon Fiber,2,567,6,1065.96,Mont-Saint-Aignan
+298,12/13/2025,Marleen Boldecke,Samsung S24,Matte Black,3,1183,15,3016.65,Pittsburgh
+299,8/14/2025,Bradley Okenfold,PS5,Stone,1,980,14,842.8,Villa Gesell
+300,2/11/2026,Elmore Muckersie,PS5,Wood,2,1128,15,1917.6,Montargis
+301,3/18/2024,Timmy Perks,Samsung S24,Matte Black,3,1087,6,3065.34,Hujirt
+302,7/16/2025,Rosemaria Silbersak,iPhone 15,Carbon Fiber,2,776,11,1381.28,New Cebu
+303,1/11/2025,Robinet Mullarkey,iPhone 14,Marble,3,722,15,1841.1,Madrid
+304,1/7/2026,Filippo Dener,MacBook Air M2,Matte Black,2,857,16,1439.76,Bojano
+305,10/29/2025,Merline Tonnesen,MacBook Air M2,Stone,2,806,6,1515.28,Tanahmerah
+306,1/30/2024,Ronni Benge,PS5,Wood,3,882,4,2540.16,Gabahan
+307,12/26/2025,Livvyy Gwyer,iPhone 15,Leather,2,785,1,1554.3,Bojongsari
+308,7/5/2025,Laureen Kyles,iPhone 15,Stone,2,518,15,880.6,Ronneby
+309,7/4/2025,Katusha Veale,Samsung S24,Matte Black,2,1175,17,1950.5,San Celestio
+310,1/21/2026,Dalston Callf,iPhone 15,Leather,2,793,18,1300.52,Gálvez
+311,7/17/2024,Giorgi Murrell,PS5,Leather,2,964,7,1793.04,Laotai
+312,5/24/2024,Sibyl Kerford,OnePlus 12,Carbon Fiber,3,685,1,2034.45,Caotan
+313,1/16/2026,Deny Millson,iPhone 15,Wood,3,868,19,2109.24,Ljubuški
+314,1/1/2024,Galina Izakovitz,PS5,Stone,2,1124,7,2090.64,Harrisburg
+315,7/22/2024,Broddy Dunniom,PS5,Marble,2,840,11,1495.2,Dongqu
+316,1/11/2026,Elroy Blaszczak,PS5,Wood,3,557,6,1570.74,Villa Serrano
+317,12/16/2025,Dian Clue,OnePlus 12,Wood,1,684,10,615.6,San Juan Atitán
+318,10/16/2025,Astra Burde,PS5,Wood,2,665,9,1210.3,Machinga
+319,2/19/2024,Claudette Echalier,OnePlus 12,Wood,2,1190,10,2142,Kambing
+320,7/15/2024,Tabina Ludlom,OnePlus 12,Wood,1,1025,18,840.5,Iganga
+321,10/10/2024,Iolanthe Mathy,Samsung S24,Wood,3,1169,17,2910.81,Tangzi
+322,10/26/2024,Georgie Gristwood,iPhone 15,Marble,1,733,7,681.69,Yangji
+323,2/25/2024,Orville Durgan,Samsung S24,Matte Black,1,1146,10,1031.4,Samouco
+324,2/18/2026,Benyamin O'Nions,iPhone 15,Stone,1,1131,11,1006.59,Mirocin
+325,11/9/2024,Corissa Lamprecht,MacBook Air M2,Matte Black,1,603,0,603,Novotroitsk
+326,1/26/2026,Dorri Kingswood,OnePlus 12,Matte Black,1,966,7,898.38,Barţa‘ah ash Sharqīyah
+327,6/21/2025,Vikky Trasler,iPhone 14,Stone,3,1106,20,2654.4,Jalālābād
+328,1/17/2026,Ashien Grise,PS5,Carbon Fiber,2,1146,4,2200.32,Chengguan
+329,10/14/2024,Dorian Pattullo,Samsung S24,Wood,1,930,16,781.2,Avignon
+330,8/7/2024,Curtice Farloe,iPhone 14,Marble,1,903,8,830.76,Ardabīl
+331,1/25/2024,Harbert Algy,MacBook Air M2,Leather,1,750,0,750,Phra Yuen
+332,4/8/2024,Gian Houltham,MacBook Air M2,Matte Black,3,797,13,2080.17,Kuching
+333,5/21/2025,Mattheus Cormode,iPhone 14,Leather,3,533,12,1407.12,Corral
+334,1/4/2025,Eleanore Sackes,OnePlus 12,Leather,2,1147,20,1835.2,Santo Amador
+335,8/18/2024,Amberly Shillabeare,MacBook Air M2,Wood,2,649,7,1207.14,Boussé
+336,12/9/2024,Wendel Manshaw,iPhone 15,Carbon Fiber,2,1187,14,2041.64,Banān
+337,5/6/2025,Maxi Comiskey,iPhone 15,Carbon Fiber,2,1091,9,1985.62,Amboasary
+338,7/23/2024,Ezekiel Tretwell,iPhone 14,Carbon Fiber,3,521,4,1500.48,Balekersukamaju
+339,9/8/2024,Nancy Bartlomieczak,MacBook Air M2,Stone,2,1077,16,1809.36,Bissorã
+340,1/19/2024,Binny Karchowski,iPhone 14,Wood,2,870,16,1461.6,Novopokrovka
+341,4/14/2024,Chaunce Aynsley,OnePlus 12,Marble,3,967,16,2436.84,Vigo
+342,2/24/2025,Brittany Ordish,iPhone 14,Marble,3,921,17,2293.29,Youguzhuang
+343,10/12/2024,Eolanda Golling,iPhone 15,Stone,2,783,0,1566,Winston Salem
+344,2/10/2026,Harriett Covelle,iPhone 14,Leather,3,561,8,1548.36,Dashiren
+345,9/1/2025,Avril Todari,MacBook Air M2,Carbon Fiber,1,723,11,643.47,Xiaolan
+346,4/12/2025,Donnie Gregorowicz,Samsung S24,Wood,1,527,10,474.3,Banjar Bali
+347,4/15/2024,Dotty Mussilli,PS5,Marble,3,935,17,2328.15,Penambangan
+348,8/28/2025,Hasheem Shorter,iPhone 14,Leather,2,1074,0,2148,Kuala Terengganu
+349,2/10/2024,Catrina Eldridge,iPhone 14,Wood,3,1136,0,3408,Annino
+350,6/30/2024,Marthe Umpleby,iPhone 14,Matte Black,1,1109,9,1009.19,Nhà Bè
+351,4/5/2025,Vachel Stancliffe,Samsung S24,Matte Black,2,945,19,1530.9,Lago dos Rodrigues
+352,1/23/2024,Cassi Durant,MacBook Air M2,Carbon Fiber,2,611,0,1222,Bala Murghab
+353,2/22/2024,Paulita Kaming,Samsung S24,Carbon Fiber,2,1193,1,2362.14,Qiwen
+354,3/26/2024,Windham Slimming,iPhone 14,Marble,3,1058,12,2793.12,Atlanta
+355,12/24/2025,Stan Tombleson,iPhone 14,Marble,3,1118,4,3219.84,Yezhou
+356,2/22/2024,Brett Cuddon,iPhone 14,Wood,1,826,7,768.18,Nizhnyaya Tura
+357,1/28/2025,Orson Kaasmann,iPhone 14,Wood,2,900,7,1674,Shabqadar
+358,6/17/2025,Karee Minker,OnePlus 12,Carbon Fiber,1,942,6,885.48,Mariscala
+359,11/21/2024,Nicolea Duplain,Samsung S24,Leather,1,765,4,734.4,Vårby
+360,8/26/2025,Clementia Treacy,iPhone 15,Carbon Fiber,3,837,5,2385.45,Bakau
+361,11/27/2024,Kahlil McCrorie,OnePlus 12,Leather,2,833,11,1482.74,Chang’an
+362,4/4/2024,Quinton Ruppert,PS5,Leather,1,1134,8,1043.28,Santiago de las Vegas
+363,7/27/2024,Saudra Aimeric,Samsung S24,Carbon Fiber,1,859,20,687.2,København
+364,6/11/2025,Staford Lacheze,Samsung S24,Stone,2,960,16,1612.8,Kaiyuan
+365,10/11/2025,Giulietta Wards,Samsung S24,Matte Black,3,1117,18,2747.82,Wurigelebur
+366,11/5/2025,Tomkin Bevan,iPhone 15,Carbon Fiber,2,878,0,1756,Bankeryd
+367,2/11/2026,Ferrel Ruck,Samsung S24,Matte Black,2,1079,19,1747.98,Butel
+368,2/13/2025,Alica Batha,PS5,Wood,2,725,11,1290.5,Ágios Athanásios
+369,12/24/2024,Arnie Fergyson,PS5,Marble,2,1154,11,2054.12,San Fernando
+370,12/20/2024,Alia Stanfield,MacBook Air M2,Carbon Fiber,2,753,18,1234.92,Goraj
+371,3/2/2024,Tawsha Westman,iPhone 14,Wood,3,674,19,1637.82,Bueng Kan
+372,12/16/2025,Hedda Whear,OnePlus 12,Stone,2,604,17,1002.64,Kněžpole
+373,6/30/2025,Hercules Feighry,PS5,Stone,2,628,6,1180.64,Kotayk’
+374,12/24/2024,Barthel Bingall,OnePlus 12,Carbon Fiber,1,760,12,668.8,Svojat
+375,6/12/2024,Evelina Durkin,OnePlus 12,Wood,2,1146,6,2154.48,Tayabamba
+376,1/2/2024,Padgett Odom,MacBook Air M2,Stone,3,502,13,1310.22,Čačak
+377,3/27/2024,Leif Revance,iPhone 15,Stone,3,1067,17,2656.83,Salogon
+378,11/16/2024,Cletis Skirving,Samsung S24,Carbon Fiber,3,1172,14,3023.76,Legok
+379,10/11/2025,Tobye Roakes,iPhone 15,Wood,3,554,1,1645.38,Chelgard
+380,11/16/2024,Valina Brashaw,iPhone 15,Carbon Fiber,1,1067,11,949.63,Letlhakane
+381,12/5/2024,Dell Longland,Samsung S24,Carbon Fiber,2,647,5,1229.3,Tajan
+382,4/2/2024,Penelope Rushe,iPhone 15,Wood,3,835,8,2304.6,Stąporków
+383,4/22/2025,Hermon Wearden,MacBook Air M2,Carbon Fiber,3,701,11,1871.67,Shreveport
+384,10/26/2024,Phineas Di Franceshci,PS5,Wood,3,891,15,2272.05,Libei
+385,8/28/2024,Felita Le Estut,OnePlus 12,Carbon Fiber,1,1168,0,1168,Tylicz
+386,4/5/2024,Gerik Bantick,iPhone 14,Marble,2,940,10,1692,Čajetina
+387,4/20/2025,Caroljean Rowlinson,PS5,Carbon Fiber,3,890,1,2643.3,Castanheira de Pêra
+388,5/12/2024,Coleman Andres,iPhone 14,Marble,1,1104,2,1081.92,Obernai
+389,5/31/2024,Park Sewards,iPhone 14,Marble,1,1079,2,1057.42,Pedro Leopoldo
+390,6/11/2024,Hakim Bolus,OnePlus 12,Marble,2,792,1,1568.16,Sokolo
+391,4/17/2025,Farley Gosden,iPhone 14,Matte Black,3,1068,12,2819.52,Balkh
+392,7/28/2024,Philippa Andrew,Samsung S24,Matte Black,1,531,3,515.07,Ungsang
+393,10/9/2025,Kimmie Kitman,MacBook Air M2,Stone,2,649,15,1103.3,Quinta
+394,1/6/2024,Amil Muneely,iPhone 15,Wood,2,615,9,1119.3,Niška Banja
+395,8/12/2025,Shermie Ryburn,iPhone 15,Leather,2,1019,19,1650.78,Jajarkrajan
+396,5/4/2024,Dun Kerin,MacBook Air M2,Matte Black,2,943,16,1584.24,Mexico
+397,7/20/2025,Taber Bouller,OnePlus 12,Marble,1,864,17,717.12,Tigaon
+398,4/4/2024,Nettle Kull,iPhone 15,Marble,2,601,15,1021.7,Poyang
+399,12/9/2024,Cyrille Kelemen,MacBook Air M2,Carbon Fiber,2,662,12,1165.12,Arrabal
+400,7/10/2025,Raven Sehorsch,MacBook Air M2,Wood,2,691,16,1160.88,Kalenderovci Donji
+401,4/9/2025,Cariotta Saffran,iPhone 14,Wood,2,643,16,1080.24,Santander
+402,3/20/2025,Tommie Hewins,PS5,Stone,2,1124,16,1888.32,Karanganyar
+403,2/16/2026,Cyrus Rupke,PS5,Matte Black,3,1185,4,3412.8,Angoulême
+404,8/30/2025,Rodina Konerding,Samsung S24,Carbon Fiber,1,1172,20,937.6,Yashikera
+405,11/29/2024,Christophorus O'Rowane,PS5,Wood,1,1080,1,1069.2,Copán
+406,7/17/2024,Towney Jakubovits,PS5,Marble,3,992,20,2380.8,Nueva Imperial
+407,6/19/2024,Reggi Wolters,Samsung S24,Stone,2,997,17,1655.02,Tayabo
+408,4/24/2025,Grissel Tremayne,Samsung S24,Leather,1,545,9,495.95,Iraquara
+409,7/2/2024,Merrilee Duffree,Samsung S24,Marble,1,546,4,524.16,Samut Songkhram
+410,3/2/2024,Marlane Tremayne,PS5,Leather,3,597,12,1576.08,Obukhiv
+411,3/1/2024,Bendite Marfield,iPhone 14,Stone,1,818,12,719.84,Sixi
+412,2/5/2024,Atlanta McGiffie,OnePlus 12,Stone,3,537,2,1578.78,Sidoaji
+413,7/30/2024,Linnea Parfett,iPhone 14,Matte Black,3,792,15,2019.6,Bang Sai
+414,3/5/2025,Saundra Tesche,PS5,Stone,2,646,12,1136.96,Zīrakī
+415,12/23/2025,Dominique Ottam,MacBook Air M2,Leather,2,1072,4,2058.24,Yandang
+416,1/15/2025,Stefania Mertsching,PS5,Matte Black,2,870,5,1653,Gaopeng
+417,12/14/2024,Lorinda Lomond,Samsung S24,Wood,3,639,13,1667.79,Philadelphia
+418,2/6/2026,Christoforo Pringell,OnePlus 12,Leather,2,594,10,1069.2,Narach
+419,9/8/2025,Joseito Jedrysik,MacBook Air M2,Leather,3,873,8,2409.48,Visby
+420,1/14/2024,Ron Puddifer,OnePlus 12,Stone,1,772,19,625.32,Santa Cruz
+421,3/4/2024,Hewie Firle,iPhone 15,Matte Black,2,1042,8,1917.28,Diancun
+422,4/15/2025,Dalia Tooher,OnePlus 12,Matte Black,2,895,18,1467.8,Trondheim
+423,3/20/2025,Desmond Croisdall,iPhone 15,Wood,1,761,20,608.8,Sandakan
+424,9/19/2024,Scarface Burner,Samsung S24,Stone,1,708,2,693.84,Higetegera
+425,2/23/2025,Cal Gian,iPhone 14,Leather,1,527,19,426.87,Dafundo
+426,7/29/2024,Barbe Livingstone,iPhone 15,Leather,1,581,12,511.28,Chřibská
+427,1/5/2025,Gothart Paffot,OnePlus 12,Wood,2,901,5,1711.9,Strawberry Hills
+428,11/1/2025,Lane Primrose,PS5,Leather,1,967,4,928.32,Tëplaya Gora
+429,9/5/2025,Roseanna Masters,MacBook Air M2,Marble,3,872,10,2354.4,Sainte-Anne-des-Monts
+430,9/17/2025,Robbie Mc Caughan,PS5,Leather,3,828,4,2384.64,Västanfjärd
+431,6/22/2024,Ernaline Lyness,Samsung S24,Carbon Fiber,2,705,19,1142.1,Hadyach
+432,8/8/2025,Jeffy Lowle,Samsung S24,Matte Black,1,928,19,751.68,Quận Tân Phú
+433,11/4/2025,Mathilda Grzeszczyk,iPhone 15,Leather,1,810,8,745.2,Tabug
+434,9/2/2024,Arly Reubbens,OnePlus 12,Wood,1,925,13,804.75,Ismailia
+435,2/24/2025,Alwin Syder,iPhone 14,Carbon Fiber,1,767,3,743.99,Toamasina
+436,4/20/2025,Katlin Nevill,iPhone 14,Marble,3,1090,19,2648.7,Beicheng
+437,9/30/2025,Dalis Normaville,PS5,Stone,3,1028,18,2528.88,Ladushkin
+438,1/27/2024,Ophelia Tierny,MacBook Air M2,Wood,1,831,4,797.76,Buarcos
+439,10/14/2025,Camel Ick,OnePlus 12,Matte Black,1,910,1,900.9,Wentai
+440,6/21/2025,Zelig Sier,iPhone 14,Marble,2,1092,1,2162.16,Salitral
+441,1/30/2025,Janaye Ream,Samsung S24,Marble,3,907,12,2394.48,Sukpak
+442,3/15/2024,Shana Prichet,iPhone 15,Leather,2,701,9,1275.82,Lansing
+443,3/24/2024,Orel Mordaunt,iPhone 14,Matte Black,1,975,1,965.25,Unión de Reyes
+444,1/22/2026,Herrick Posen,iPhone 14,Marble,3,1177,8,3248.52,Hofors
+445,3/25/2025,Paolo Bellworthy,MacBook Air M2,Marble,2,951,3,1844.94,Cimanggu
+446,3/12/2024,Briney Gilberthorpe,iPhone 15,Leather,1,954,12,839.52,Bangrat
+447,12/6/2024,Sydney Corbyn,PS5,Carbon Fiber,3,745,4,2145.6,El Limón
+448,11/3/2025,Natka Stollenhof,iPhone 15,Leather,1,976,9,888.16,Koszęcin
+449,6/8/2025,Berget Ledingham,OnePlus 12,Carbon Fiber,1,973,11,865.97,Maia
+450,6/3/2024,Elita Capes,iPhone 15,Marble,1,583,15,495.55,Kouango
+451,8/30/2025,Abbie Antonnikov,MacBook Air M2,Leather,3,1074,16,2706.48,Nangka
+452,10/30/2025,Manuel Reubens,iPhone 15,Leather,3,1045,10,2821.5,Shiroi
+453,5/5/2025,Whitby Fallanche,PS5,Wood,2,1078,11,1918.84,Tsagaandörvölj
+454,5/19/2025,Jeramie Troake,Samsung S24,Leather,1,929,20,743.2,Michałowo
+455,9/1/2025,Adella Szreter,PS5,Leather,1,909,10,818.1,Bayshint
+456,7/16/2024,Maura Dixon,PS5,Carbon Fiber,2,931,6,1750.28,Baoshan
+457,4/22/2025,Heinrik Mouget,OnePlus 12,Carbon Fiber,3,954,10,2575.8,Norberg
+458,1/15/2024,Dode Darkin,iPhone 15,Matte Black,1,648,6,609.12,Kobilje
+459,12/19/2024,Avie Martynka,iPhone 15,Stone,1,792,4,760.32,Qingnianlu
+460,4/22/2025,Aldrich Legion,iPhone 15,Stone,2,666,5,1265.4,Mitú
+461,10/5/2024,Fabien Buffin,MacBook Air M2,Marble,2,503,0,1006,Lurugan
+462,3/26/2024,Hedy Bamb,PS5,Wood,3,911,15,2323.05,Judaydah
+463,3/31/2025,Rici Innwood,MacBook Air M2,Wood,1,785,15,667.25,Zhireken
+464,12/25/2025,Meriel Mollindinia,Samsung S24,Wood,3,841,2,2472.54,Xiong’erzhai
+465,1/2/2026,Gabey Tucsell,iPhone 15,Stone,2,680,16,1142.4,El Olivar
+466,10/24/2024,Arlina Emmines,MacBook Air M2,Marble,3,583,6,1644.06,Jaguaruana
+467,4/15/2025,Nady Gainsburgh,PS5,Leather,3,510,1,1514.7,Kawage
+468,12/11/2024,Friedrick Longhurst,iPhone 15,Wood,1,795,17,659.85,Tsagaan-Olom
+469,1/29/2025,Auria Wicher,MacBook Air M2,Marble,1,1084,3,1051.48,Oslo
+470,8/16/2025,Loralie MacAless,MacBook Air M2,Marble,2,908,10,1634.4,Zákupy
+471,9/17/2025,Guntar Cornelis,iPhone 14,Matte Black,3,1150,2,3381,Shazhuang
+472,1/10/2025,Colin Kissack,MacBook Air M2,Leather,2,915,1,1811.7,Trondheim
+473,1/6/2025,Phebe Demogeot,PS5,Leather,2,616,8,1133.44,Grygov
+474,1/6/2025,Dylan Zapatero,PS5,Wood,2,551,15,936.7,Menggusi
+475,10/6/2024,Katharine Edgson,PS5,Carbon Fiber,3,988,17,2460.12,Guaçuí
+476,7/6/2024,Nissa Sibborn,PS5,Marble,2,1142,16,1918.56,Munka-Ljungby
+477,12/4/2024,Georgy Wareing,Samsung S24,Carbon Fiber,2,797,6,1498.36,Chajarí
+478,2/8/2025,Reider Blount,OnePlus 12,Stone,3,920,18,2263.2,Chahār Burj
+479,8/9/2024,Shalom Wodham,iPhone 15,Stone,3,793,15,2022.15,Tartagal
+480,12/16/2024,Theresita Aloshikin,MacBook Air M2,Carbon Fiber,1,714,3,692.58,Abuyog
+481,9/25/2024,Eran Le Barre,iPhone 14,Carbon Fiber,2,557,15,946.9,Kabacan
+482,11/13/2025,Gallagher Whetnall,MacBook Air M2,Matte Black,2,1003,1,1985.94,Kökar
+483,10/27/2025,Debor Soden,OnePlus 12,Leather,3,827,9,2257.71,Xihe
+484,2/13/2024,Orsa Ilchenko,MacBook Air M2,Leather,3,517,10,1395.9,Koa
+485,4/20/2024,Shelly Cervantes,Samsung S24,Marble,2,988,1,1956.24,Shangrao
+486,3/30/2024,Amii Nevison,iPhone 15,Wood,1,954,1,944.46,Iballë
+487,12/4/2024,Gerianne Boshier,OnePlus 12,Carbon Fiber,3,1016,6,2865.12,Pangapisan
+488,10/14/2025,Christin Bosson,PS5,Wood,1,593,18,486.26,Mojoroto
+489,1/13/2024,Athena Yerrall,Samsung S24,Matte Black,1,573,16,481.32,Lukavice
+490,10/20/2025,Coral Hassin,PS5,Wood,1,532,9,484.12,Kanzaki
+491,8/10/2024,Padget Saller,OnePlus 12,Carbon Fiber,1,543,15,461.55,Tongquan
+492,3/26/2025,Kale Brailey,Samsung S24,Carbon Fiber,2,774,16,1300.32,Calabaca
+493,11/26/2025,Jodie Butrimovich,iPhone 14,Wood,1,751,16,630.84,Kiel
+494,1/31/2025,Jervis Bartosek,PS5,Stone,3,996,8,2748.96,Gelatik
+495,2/15/2024,Drona Exer,PS5,Marble,3,538,7,1501.02,Banho e Carvalhosa
+496,2/14/2026,Nadya Jagels,Samsung S24,Carbon Fiber,2,1074,3,2083.56,Hatton
+497,2/20/2026,Kim Queyos,PS5,Stone,1,726,9,660.66,Cerro Punta
+498,12/4/2025,Chester Dykins,iPhone 15,Marble,1,620,12,545.6,Ishëm
+499,4/23/2025,Mal Loades,PS5,Matte Black,3,837,5,2385.45,Komsomolets
+500,4/14/2025,Adams Nesfield,OnePlus 12,Carbon Fiber,2,898,1,1778.04,Mangga Dua
+501,12/17/2025,Flore Losano,iPhone 14,Stone,3,519,1,1541.43,Tuguanpu
+502,5/19/2024,Freddy McMaster,iPhone 15,Carbon Fiber,2,1093,20,1748.8,Yujing
+503,7/29/2025,Far Mathy,PS5,Matte Black,2,1194,5,2268.6,Khisarya
+504,1/16/2024,Joli Defau,iPhone 14,Marble,1,707,1,699.93,Cabittaogan
+505,1/7/2025,Cordy Lartice,iPhone 15,Marble,1,654,12,575.52,Daba
+506,8/24/2025,Leilah Meakin,Samsung S24,Carbon Fiber,3,980,11,2616.6,Hauhena
+507,1/31/2026,Madeleine Harnell,Samsung S24,Stone,3,753,0,2259,Pangu
+508,3/6/2024,Hi Plumridege,iPhone 14,Wood,2,636,18,1043.04,Shuigou’ao
+509,3/2/2025,Levy McCullogh,PS5,Marble,1,1122,7,1043.46,Yanwukou
+510,8/1/2024,Rodi O'Crigan,MacBook Air M2,Stone,3,1149,20,2757.6,Ishëm
+511,1/1/2026,Valry Sheridan,MacBook Air M2,Marble,1,1113,11,990.57,Cikendi
+512,4/19/2024,Omero Sherred,OnePlus 12,Leather,1,666,4,639.36,Ailigandí
+513,5/10/2025,Micky Vannucci,PS5,Leather,3,970,12,2560.8,Dāngām
+514,6/17/2024,Lizzy Kernoghan,OnePlus 12,Marble,3,599,2,1761.06,Algarvia
+515,5/22/2025,Morgana Ricardin,iPhone 14,Matte Black,2,524,2,1027.04,Longquan
+516,1/6/2024,Berk Gladding,iPhone 15,Wood,2,860,5,1634,San Juan
+517,7/10/2024,Faustina Lippingwell,OnePlus 12,Stone,3,1090,9,2975.7,Panjir
+518,12/25/2025,Jany Sooper,iPhone 15,Stone,1,900,11,801,Xiji
+519,2/8/2026,Ethelda Sacaze,PS5,Stone,3,1108,4,3191.04,Akhfennir
+520,5/5/2025,Hakim Farrent,iPhone 14,Carbon Fiber,3,612,5,1744.2,Calaya
+521,1/15/2025,Melisent Hallowell,iPhone 15,Carbon Fiber,1,798,17,662.34,Puncakmanis
+522,12/1/2024,Mannie Perham,PS5,Matte Black,3,740,11,1975.8,Ramalhal
+523,11/29/2025,Lianne Danter,MacBook Air M2,Matte Black,1,617,16,518.28,Banjarjo
+524,8/8/2025,Hannie Hearons,PS5,Leather,3,768,3,2234.88,Qilong
+525,1/22/2026,Lorianna Barles,MacBook Air M2,Stone,1,594,10,534.6,Malawa
+526,6/23/2024,Burnaby Moulden,MacBook Air M2,Marble,2,779,10,1402.2,København
+527,12/22/2024,Jaimie Fabb,OnePlus 12,Stone,2,648,19,1049.76,Kukuluk
+528,2/1/2024,Pavia Prisley,OnePlus 12,Carbon Fiber,1,767,12,674.96,Niyang
+529,5/3/2024,Rubin Prettjohn,Samsung S24,Stone,1,1084,0,1084,Louisville
+530,8/15/2024,Donn Pitsall,OnePlus 12,Matte Black,1,820,10,738,Helsingborg
+531,12/23/2025,Wayne Garfit,MacBook Air M2,Leather,1,914,15,776.9,Andongwei
+532,12/26/2024,Sigfried Venart,iPhone 14,Stone,3,1112,0,3336,Pedome
+533,8/31/2025,Rosella Wride,OnePlus 12,Marble,2,610,16,1024.8,Butwāl
+534,4/7/2025,Elton Clifford,iPhone 14,Leather,1,858,11,763.62,Yessentukskaya
+535,1/11/2025,Cinda Baden,Samsung S24,Wood,1,1187,16,997.08,Hankazi
+536,1/25/2025,Wright Pickford,OnePlus 12,Marble,1,606,9,551.46,Senta
+537,5/1/2025,Dicky Grinin,MacBook Air M2,Wood,2,829,18,1359.56,Hougang
+538,4/13/2024,Aridatha Jellico,iPhone 14,Matte Black,1,888,11,790.32,Sui’an
+539,11/15/2025,Urbano Wind,iPhone 14,Stone,3,613,8,1691.88,Xinhuang
+540,6/11/2024,Oneida Dolohunty,iPhone 14,Marble,3,815,5,2322.75,Zachepylivka
+541,1/11/2026,Aloise St. Quentin,PS5,Leather,3,646,19,1569.78,Oslo
+542,8/27/2025,Alyssa Campe,iPhone 14,Wood,1,683,8,628.36,Haikoudajie
+543,3/31/2025,Thacher Lamey,MacBook Air M2,Leather,3,892,14,2301.36,Longzhou
+544,9/20/2025,Brande Pourveer,iPhone 14,Marble,2,994,7,1848.84,Paris 09
+545,9/8/2025,Dex Robelow,OnePlus 12,Stone,3,1086,20,2606.4,Toutuo
+546,11/21/2024,Talbert Thewlis,Samsung S24,Marble,3,1197,5,3411.45,Vynohradivka
+547,10/21/2024,Hadley Munday,iPhone 14,Matte Black,1,1169,2,1145.62,Goshogawara
+548,12/16/2025,Christan Corkish,iPhone 14,Carbon Fiber,2,745,11,1326.1,Tarikolot
+549,1/30/2025,Vivien Dewi,PS5,Carbon Fiber,3,1078,18,2651.88,Krupka
+550,7/15/2025,Morly Aspell,iPhone 14,Carbon Fiber,3,890,0,2670,Al Jarrāḩī
+551,7/14/2025,Tawsha McAsgill,PS5,Marble,3,583,1,1731.51,Shitan
+552,2/19/2026,Diahann Niccolls,iPhone 14,Carbon Fiber,1,1120,7,1041.6,Xiejiaya
+553,5/25/2024,Theodor Dalliwater,iPhone 15,Carbon Fiber,2,788,7,1465.68,Kampungruweh
+554,12/19/2025,Darrick Farens,Samsung S24,Carbon Fiber,1,1150,14,989,Mukayrās
+555,2/25/2025,Zara Tace,OnePlus 12,Matte Black,3,944,13,2463.84,Bom Jesus do Itabapoana
+556,4/12/2025,Averil Counsell,iPhone 14,Marble,3,840,2,2469.6,Le Mans
+557,4/17/2025,Ginger Waters,PS5,Matte Black,2,724,2,1419.04,Paris 20
+558,1/25/2026,Bennie Piscotti,OnePlus 12,Matte Black,1,541,18,443.62,Bor
+559,10/9/2024,Hugh Gellion,OnePlus 12,Stone,2,705,15,1198.5,Kalix
+560,6/15/2025,Massimo Chung,MacBook Air M2,Wood,3,1105,13,2884.05,Bhairāhawā
+561,10/14/2024,Johna Bertelmot,PS5,Stone,1,1049,12,923.12,Meylan
+562,9/18/2025,Noelani Parzizek,iPhone 14,Matte Black,3,519,20,1245.6,Tangub
+563,12/13/2025,Eldin Laxston,PS5,Wood,1,873,6,820.62,Satinka
+564,7/6/2024,Fernando Willers,PS5,Stone,3,572,13,1492.92,Níkaia
+565,12/7/2024,Kaspar Bezzant,iPhone 14,Marble,3,1129,14,2912.82,Geghanist
+566,6/17/2025,Gert Trustram,PS5,Leather,3,937,4,2698.56,Zhutian
+567,2/11/2026,Tedi Cuberley,iPhone 14,Matte Black,2,856,5,1626.4,Pélla
+568,8/29/2024,Skippy Somerlie,iPhone 15,Wood,2,1035,20,1656,Kon Tum
+569,4/27/2024,Perkin Ledram,Samsung S24,Carbon Fiber,3,578,16,1456.56,Baraguá
+570,2/7/2026,Kristos Yanele,MacBook Air M2,Matte Black,1,1127,12,991.76,Ouanaminthe
+571,6/7/2024,Filippa Wetton,OnePlus 12,Wood,2,690,14,1186.8,Sneek
+572,2/28/2025,Mitch Artingstall,Samsung S24,Leather,3,1071,2,3148.74,Czarna Białostocka
+573,10/15/2024,Zacherie Sijmons,MacBook Air M2,Carbon Fiber,1,1016,1,1005.84,Lokosovo
+574,4/30/2025,Cordell Wetherald,MacBook Air M2,Carbon Fiber,1,690,12,607.2,Dresden
+575,10/14/2025,Benoite Shipman,iPhone 14,Leather,1,636,9,578.76,Mirów
+576,7/4/2025,Logan Gaukroger,Samsung S24,Stone,2,1161,19,1880.82,Sośnie
+577,5/15/2025,Ichabod Blasdale,MacBook Air M2,Stone,1,677,15,575.45,El Kef
+578,4/9/2025,Bengt Lissemore,Samsung S24,Leather,1,883,3,856.51,Dula’er Ewenke Minzu
+579,5/20/2024,Ora Cartlidge,OnePlus 12,Stone,3,631,19,1533.33,Caen
+580,10/4/2025,Shari Mynett,PS5,Wood,2,922,0,1844,Vargem Grande do Sul
+581,12/18/2025,Rey Menier,iPhone 14,Marble,3,538,17,1339.62,Richibucto
+582,1/21/2024,Willyt Gipp,OnePlus 12,Marble,3,1019,9,2781.87,Owerri
+583,11/6/2025,Edith Raftery,iPhone 14,Matte Black,2,796,13,1385.04,Anadia
+584,9/8/2025,Ozzy Clousley,MacBook Air M2,Marble,2,1194,7,2220.84,Wuping
+585,4/18/2024,Debi Urvoy,iPhone 15,Marble,3,609,4,1753.92,Jiufeng
+586,2/17/2024,Kippar Finlay,MacBook Air M2,Marble,2,1133,1,2243.34,Belo Jardim
+587,2/28/2024,Connor Allaway,Samsung S24,Marble,1,1045,4,1003.2,Nancy
+588,1/23/2025,Harlie Pioli,OnePlus 12,Leather,1,715,5,679.25,Nizhneivkino
+589,2/14/2025,Aldric Kopp,iPhone 14,Matte Black,2,774,9,1408.68,Orsay
+590,2/22/2024,Eydie Grinishin,iPhone 15,Leather,3,716,17,1782.84,Ngarus
+591,1/16/2026,Courtney Burston,MacBook Air M2,Leather,3,992,18,2440.32,Inicbulan
+592,11/7/2025,Lyndel Iddenden,iPhone 14,Stone,3,1045,15,2664.75,Lesichevo
+593,12/11/2025,Rafaelia Creevy,MacBook Air M2,Carbon Fiber,1,746,8,686.32,Shangyuan
+594,8/14/2025,Jo-anne Ault,OnePlus 12,Matte Black,1,1132,16,950.88,Las Palmas
+595,10/17/2025,Julieta Hallor,Samsung S24,Matte Black,2,802,0,1604,Chuqui Chuqui
+596,6/8/2025,Albertine Covendon,iPhone 14,Stone,2,899,7,1672.14,Marapat
+597,4/6/2024,Dallis Chaudhry,MacBook Air M2,Matte Black,3,570,3,1658.7,Poá
+598,11/7/2025,Orlan Paschek,OnePlus 12,Wood,1,503,19,407.43,Dolno Palčište
+599,6/23/2024,Denna Scoyles,iPhone 15,Carbon Fiber,1,792,6,744.48,Gludug
+600,10/14/2024,Linn Sirkett,Samsung S24,Stone,3,634,9,1730.82,Krajan Winong
+601,4/10/2024,Salvidor Hens,Samsung S24,Marble,3,587,10,1584.9,Sali
+602,7/20/2025,Hedda Wheelwright,PS5,Carbon Fiber,1,1033,1,1022.67,Dawang
+603,5/2/2024,Kamilah Saddington,iPhone 14,Stone,3,1081,12,2853.84,Terenozek
+604,2/1/2026,Shirleen Brogan,MacBook Air M2,Leather,3,1058,19,2570.94,Nancun
+605,1/13/2025,Dalila Erdes,Samsung S24,Carbon Fiber,1,966,13,840.42,Glafirovka
+606,3/23/2025,Paulina Monson,MacBook Air M2,Wood,1,1194,18,979.08,Datuan
+607,3/16/2025,Rosaleen Bardwall,MacBook Air M2,Matte Black,1,1062,1,1051.38,Jalupang Dua
+608,6/13/2024,Rina Halstead,iPhone 15,Leather,2,1038,16,1743.84,Santa Marta
+609,2/16/2026,Quincy Streeten,OnePlus 12,Marble,1,1025,16,861,Gibato
+610,9/10/2025,Peterus Cherry,MacBook Air M2,Marble,1,1194,7,1110.42,Novyy Starodub
+611,5/29/2025,Dona D'Antonio,OnePlus 12,Stone,1,650,17,539.5,Kamień Pomorski
+612,5/4/2024,Mariya Jurgenson,Samsung S24,Matte Black,2,756,16,1270.08,Shido
+613,3/16/2024,Lola Wigin,MacBook Air M2,Marble,2,1144,17,1899.04,Çepan
+614,2/12/2026,Ivie Aldridge,PS5,Marble,3,511,11,1364.37,Goiás
+615,2/7/2026,Deonne Donativo,PS5,Marble,3,518,5,1476.3,Shazhuang
+616,7/7/2025,Weylin Guinnane,MacBook Air M2,Stone,2,739,8,1359.76,Naikolan
+617,12/19/2025,Thorsten Epple,iPhone 15,Wood,3,803,12,2119.92,Lancaster
+618,2/12/2025,Kylie Wedon,iPhone 15,Stone,2,729,19,1180.98,Évry
+619,5/2/2025,Taryn Berthelmot,OnePlus 12,Carbon Fiber,3,883,3,2569.53,Bokoro
+620,6/22/2024,Lutero Burridge,PS5,Marble,1,1045,14,898.7,Nowosielce
+621,2/11/2025,Lorin Jeanon,OnePlus 12,Marble,1,875,6,822.5,Tamarindo
+622,8/5/2025,Aurthur Jollands,iPhone 14,Leather,2,1014,7,1886.04,Yanjiang
+623,2/13/2025,Lotty Load,PS5,Carbon Fiber,3,699,3,2034.09,Sangojar
+624,1/8/2024,Urson Worviell,iPhone 14,Marble,1,1107,7,1029.51,Muang Sing
+625,12/5/2024,Lauri Petersen,MacBook Air M2,Carbon Fiber,2,603,15,1025.1,Jeruk
+626,2/22/2025,Philippe Standring,PS5,Stone,3,673,17,1675.77,Smolensk
+627,9/2/2024,Amabel Jammet,iPhone 15,Leather,1,1102,13,958.74,Ordóñez
+628,1/13/2026,Kristi Bettenson,iPhone 15,Matte Black,2,781,7,1452.66,Złoty Stok
+629,5/12/2025,Tulley Lindman,OnePlus 12,Wood,1,983,12,865.04,Farnham
+630,5/22/2025,Ondrea Deeson,iPhone 15,Matte Black,3,852,18,2095.92,Zinder
+631,1/30/2026,Brantley Kinman,iPhone 14,Matte Black,3,740,14,1909.2,Neópolis
+632,5/25/2024,Nonie Rosina,PS5,Stone,3,667,18,1640.82,Jistebník
+633,3/20/2024,Tate Gorgen,iPhone 15,Wood,1,892,11,793.88,Las Tejeras
+634,4/19/2024,Leonidas Kehoe,OnePlus 12,Matte Black,3,545,0,1635,Vorzel’
+635,10/13/2024,Amargo Kelway,iPhone 15,Stone,3,944,11,2520.48,Duas Igrejas
+636,9/15/2024,Terrye Tevelov,Samsung S24,Stone,3,568,9,1550.64,Wates
+637,1/2/2024,Jeannie Mockett,Samsung S24,Matte Black,2,832,15,1414.4,Santa Catarina Ixtahuacán
+638,2/29/2024,Allan Sawkin,MacBook Air M2,Leather,1,632,13,549.84,Omoku
+639,6/15/2024,Bernadine Cosham,OnePlus 12,Marble,1,1067,2,1045.66,Kaiama
+640,2/2/2026,Randie Pikesley,iPhone 15,Leather,1,1032,20,825.6,Zarumilla
+641,9/1/2025,Nikolia Tiley,OnePlus 12,Matte Black,3,799,4,2301.12,Chaloem Phra Kiat
+642,7/1/2025,Lesly Hammell,Samsung S24,Matte Black,2,1052,17,1746.32,Naschel
+643,1/3/2025,Cathlene Ferronier,iPhone 15,Wood,2,1062,15,1805.4,Guanyinsi
+644,4/29/2024,Rollo Zanni,OnePlus 12,Stone,1,609,12,535.92,Itapicuru
+645,4/14/2024,Mei Keohane,iPhone 15,Stone,1,548,3,531.56,Ubrub
+646,4/27/2024,Val Yitzhakov,MacBook Air M2,Marble,2,776,15,1319.2,Passos
+647,11/19/2024,Inez Hellwig,Samsung S24,Stone,2,693,20,1108.8,Bagu
+648,7/28/2024,Viv Balint,MacBook Air M2,Matte Black,3,684,20,1641.6,Boston
+649,2/2/2026,Kirbee Buckham,OnePlus 12,Stone,2,833,5,1582.7,Kaytitinga
+650,4/24/2024,Kelvin Aitken,iPhone 14,Matte Black,3,728,18,1790.88,Elói Mendes
+651,6/18/2024,Keelby Seldon,OnePlus 12,Matte Black,1,948,10,853.2,Tanghua
+652,4/23/2024,Francyne Poller,Samsung S24,Stone,2,961,4,1845.12,Fuhe
+653,5/11/2025,Melva Mulqueeny,PS5,Wood,2,1155,20,1848,Nong Khai
+654,7/15/2025,Clo Lorentzen,OnePlus 12,Stone,2,542,13,943.08,Dolavón
+655,8/20/2025,Madelyn Ciccottini,iPhone 15,Matte Black,3,511,2,1502.34,Liujiachang
+656,5/31/2024,Roxane Yokel,Samsung S24,Marble,2,780,8,1435.2,Mococa
+657,2/19/2025,Collie Po,PS5,Carbon Fiber,3,1197,4,3447.36,Ivanovo
+658,1/30/2026,Wald Pawelec,iPhone 15,Marble,1,976,4,936.96,Old Kilcullen
+659,4/7/2024,Ailis Geldeard,Samsung S24,Carbon Fiber,1,662,4,635.52,Thanatpin
+660,3/4/2024,Harcourt Suggate,PS5,Matte Black,1,835,18,684.7,Fujia
+661,9/2/2025,Jyoti Treasaden,OnePlus 12,Wood,1,1058,2,1036.84,Ouzini
+662,7/18/2024,Gavan Pitbladdo,MacBook Air M2,Wood,3,885,15,2256.75,Kipen’
+663,1/31/2026,Reena Burder,MacBook Air M2,Stone,2,551,20,881.6,Long Beach
+664,3/8/2025,Britni Halt,MacBook Air M2,Marble,2,774,20,1238.4,Dehī
+665,10/23/2025,Murielle Etuck,PS5,Wood,2,764,3,1482.16,Cahuanuyo
+666,11/29/2024,Marcy Entres,Samsung S24,Leather,1,1159,20,927.2,Buinsk
+667,5/21/2024,Darcee Leese,iPhone 15,Stone,3,1179,16,2971.08,Lundo
+668,12/12/2025,Cindi Tippings,iPhone 15,Marble,3,1034,2,3039.96,Masoli
+669,5/1/2025,Benjamin Barsham,PS5,Matte Black,1,548,0,548,Dupnitsa
+670,1/22/2026,Jaye Winston,iPhone 15,Matte Black,2,670,16,1125.6,Jinjia
+671,9/16/2025,Israel Sterley,iPhone 14,Leather,3,889,16,2240.28,Taurage
+672,9/20/2025,Kaycee Heales,iPhone 15,Wood,2,728,4,1397.76,Chuncheon
+673,7/30/2025,Auroora Baudassi,Samsung S24,Leather,3,922,12,2434.08,Bayan Hure
+674,10/19/2024,Viviana Ruckert,iPhone 14,Marble,1,555,13,482.85,Vargem Grande Paulista
+675,11/10/2025,Abbe Clint,MacBook Air M2,Carbon Fiber,1,1021,7,949.53,Taiping
+676,10/19/2025,Flossi Topping,PS5,Stone,1,843,17,699.69,Hekou
+677,5/8/2024,Melitta Berthon,iPhone 15,Leather,1,501,16,420.84,Stepojevac
+678,4/16/2024,Eric Benka,Samsung S24,Marble,2,1197,17,1987.02,Matiguás
+679,7/13/2024,Alidia Hynde,iPhone 15,Stone,1,533,5,506.35,Kfar NaOranim
+680,11/10/2025,Stanislas Paynter,OnePlus 12,Carbon Fiber,2,641,18,1051.24,Hegarmulya
+681,1/5/2026,Kailey Rubi,MacBook Air M2,Wood,1,780,15,663,Tuofeng
+682,12/23/2024,Rosene Nottingam,PS5,Matte Black,2,946,16,1589.28,Rybatskoye
+683,7/24/2024,Jeffie Linguard,OnePlus 12,Carbon Fiber,2,806,20,1289.6,Saint-Denis
+684,4/15/2024,Trenton Jurn,iPhone 15,Wood,2,741,16,1244.88,Jombang
+685,4/13/2025,Ernestine Escudier,PS5,Stone,1,943,0,943,Russas
+686,4/1/2024,Jaquenette Shakspeare,PS5,Matte Black,3,506,14,1305.48,Strogino
+687,8/7/2024,Constance Riddle,MacBook Air M2,Carbon Fiber,2,1049,10,1888.2,Çobansığnaq
+688,2/11/2025,Hilary Wilby,iPhone 15,Carbon Fiber,3,1076,10,2905.2,Cincinnati
+689,7/19/2024,Tessi Gaughan,iPhone 15,Wood,2,903,5,1715.7,El Cantón de San Pablo
+690,12/2/2024,Jaimie Graalmans,Samsung S24,Stone,2,853,15,1450.1,Shuyuan
+691,11/22/2025,Don Salman,MacBook Air M2,Carbon Fiber,1,871,10,783.9,Augustów
+692,4/21/2025,Ragnar Staddon,iPhone 14,Matte Black,1,839,0,839,Binuangeun
+693,8/16/2024,Winnie Blaxlande,Samsung S24,Leather,3,785,10,2119.5,Venezuela
+694,9/23/2025,Art Formby,OnePlus 12,Wood,3,998,20,2395.2,Fundong
+695,5/13/2025,Gerald Halsho,PS5,Marble,3,877,11,2341.59,Puerto Varas
+696,7/9/2025,Randee Androletti,iPhone 15,Carbon Fiber,1,787,4,755.52,Maceió
+697,7/28/2024,Panchito Sheber,PS5,Leather,1,905,1,895.95,Almendra
+698,4/22/2025,Candy Robelow,iPhone 14,Wood,1,642,5,609.9,Wadeng
+699,3/15/2024,Annora Halfacre,iPhone 14,Leather,1,823,11,732.47,Port-Vila
+700,9/25/2025,Angelique Mc Gorley,MacBook Air M2,Matte Black,1,944,12,830.72,Pakis
+701,3/12/2024,Sam Pyrton,iPhone 14,Matte Black,2,995,17,1651.7,Segong
+702,5/31/2025,Jayson Braunfeld,iPhone 15,Matte Black,2,1051,16,1765.68,Agrela
+703,8/11/2025,Addy Ogdahl,OnePlus 12,Stone,2,639,9,1162.98,Tongliao
+704,7/24/2025,Dedra Jocelyn,Samsung S24,Marble,1,1023,9,930.93,San José de Ocoa
+705,6/29/2025,Blithe Hastin,MacBook Air M2,Stone,1,707,7,657.51,Savyntsi
+706,7/21/2025,Audra Ianno,PS5,Carbon Fiber,1,620,0,620,Cruzeiro
+707,5/23/2024,Dudley Akast,OnePlus 12,Wood,1,869,9,790.79,Maulawin
+708,1/20/2026,Hale Huish,Samsung S24,Marble,3,807,12,2130.48,Antopal’
+709,9/1/2024,Tildie Aitken,PS5,Leather,3,1060,11,2830.2,Almere Haven
+710,6/5/2024,Honey Sitch,MacBook Air M2,Leather,2,894,12,1573.44,Wasquehal
+711,7/18/2025,Nicolai Neathway,iPhone 15,Wood,1,1150,4,1104,T’et’ri Tsqaro
+712,2/8/2025,Giulio Arblaster,iPhone 15,Stone,2,1164,17,1932.24,Bartolomé Masó
+713,4/15/2024,Elyn Tierny,iPhone 15,Matte Black,2,738,14,1269.36,Yantian
+714,10/7/2024,Wolf Isles,iPhone 15,Leather,3,1095,5,3120.75,Si Khoraphum
+715,8/20/2024,Erin Greswell,Samsung S24,Carbon Fiber,3,781,16,1968.12,Beixiang
+716,6/12/2025,Eric Palatino,MacBook Air M2,Leather,3,1118,15,2850.9,Longchiqiao
+717,11/8/2024,Nonah Lowseley,MacBook Air M2,Leather,1,856,10,770.4,Xuji
+718,9/9/2024,Trudy Cawthery,iPhone 14,Matte Black,3,1043,8,2878.68,Sydney
+719,4/19/2024,Alice Danaher,PS5,Marble,3,1150,13,3001.5,Detusoko
+720,6/20/2025,Mae Pinchon,iPhone 15,Leather,3,793,12,2093.52,Las Matas de Santa Cruz
+721,4/14/2024,Silvester Pancoust,Samsung S24,Matte Black,1,775,9,705.25,Nueve de Julio
+722,7/1/2025,Blakeley Prestwich,OnePlus 12,Wood,2,851,10,1531.8,Niort
+723,11/5/2024,Ermanno Kinleyside,OnePlus 12,Matte Black,3,557,6,1570.74,Otllak
+724,11/29/2025,Brendin Worters,Samsung S24,Matte Black,3,658,11,1756.86,Cuiabá
+725,12/18/2024,Lorelle Brimblecombe,Samsung S24,Leather,2,1117,19,1809.54,Henggang
+726,9/25/2025,Giulio Forcer,OnePlus 12,Carbon Fiber,2,925,0,1850,Ciroyom
+727,7/31/2024,Averil Devaney,PS5,Matte Black,3,507,1,1505.79,Palilula
+728,1/26/2025,Hughie Todari,OnePlus 12,Carbon Fiber,1,1065,4,1022.4,Colonia Aurora
+729,6/4/2024,Derick Lumox,iPhone 14,Stone,3,932,14,2404.56,Abonnema
+730,11/17/2025,Minerva Clayborn,iPhone 14,Carbon Fiber,3,1025,1,3044.25,Ubatuba
+731,5/31/2024,Kial Mosedall,MacBook Air M2,Marble,3,628,17,1563.72,Delareyville
+732,1/4/2025,Isador Estcourt,iPhone 14,Wood,3,909,10,2454.3,Wengang
+733,12/8/2025,Laughton Billett,iPhone 14,Leather,3,1173,12,3096.72,Heshan
+734,9/22/2025,Tannie Shepherd,PS5,Matte Black,3,726,20,1742.4,Wakapuken
+735,7/25/2025,Pryce De Cristofalo,Samsung S24,Stone,2,945,3,1833.3,San José
+736,8/31/2024,Joel Dosedale,iPhone 14,Marble,1,530,19,429.3,Abreus
+737,12/19/2024,Chickie Farlamb,OnePlus 12,Matte Black,1,533,10,479.7,Khandagayty
+738,5/15/2024,Ashlin Robichon,iPhone 15,Stone,1,654,7,608.22,Anaráchi
+739,7/11/2025,Kipper Halesworth,iPhone 15,Marble,3,565,13,1474.65,Jietou
+740,12/6/2024,Gardie Owbrick,MacBook Air M2,Leather,3,890,14,2296.2,Mamu
+741,9/16/2024,Fidelio Mongin,Samsung S24,Leather,3,1060,2,3116.4,Voyinka
+742,6/29/2024,Devonne Walbrook,MacBook Air M2,Leather,1,591,3,573.27,Fengcheng
+743,3/22/2025,Nollie Gierek,PS5,Matte Black,2,697,15,1184.9,Thymianá
+744,12/10/2024,Caroljean Meneo,iPhone 15,Carbon Fiber,3,530,4,1526.4,Headlands
+745,2/9/2026,Angelika Matveiko,MacBook Air M2,Stone,1,739,8,679.88,Honglan
+746,12/7/2024,Fax Dudderidge,iPhone 15,Marble,2,601,11,1069.78,Weixin
+747,10/2/2025,Rosemaria Maddin,MacBook Air M2,Carbon Fiber,2,927,17,1538.82,Sydney South
+748,9/29/2024,Giulio McPhilip,PS5,Carbon Fiber,2,823,10,1481.4,Täby
+749,2/3/2025,Angelique Van Der Weedenburg,iPhone 15,Stone,3,955,18,2349.3,Kolondiéba
+750,4/16/2025,Horatia Fayers,OnePlus 12,Wood,2,766,3,1486.04,Naru
+751,8/26/2025,North Sollis,iPhone 15,Stone,2,1001,19,1621.62,Maksatikha
+752,9/1/2024,Hasheem Varne,PS5,Stone,3,586,1,1740.42,Salamrejo
+753,11/25/2025,Caresse Hanhardt,Samsung S24,Marble,2,826,9,1503.32,Trujillo
+754,5/24/2025,Mic Tissier,MacBook Air M2,Leather,1,848,18,695.36,Cermee
+755,1/12/2024,Anita Hyne,OnePlus 12,Marble,3,589,8,1625.64,Pankrushikha
+756,1/25/2024,Krystal Massen,iPhone 15,Wood,3,1067,7,2976.93,Yuefeng
+757,1/23/2025,Mirella Prandini,Samsung S24,Marble,3,863,11,2304.21,Peer
+758,3/13/2024,Samuele Allom,Samsung S24,Stone,2,992,12,1745.92,Cigembor
+759,7/31/2025,Wanda Crilly,Samsung S24,Matte Black,2,587,19,950.94,Içara
+760,2/10/2025,Lindy Lanktree,Samsung S24,Leather,1,578,9,525.98,Suresnes
+761,7/21/2024,Hertha Maddison,MacBook Air M2,Leather,2,1005,13,1748.7,Lazi
+762,5/25/2024,Sol Peirone,MacBook Air M2,Matte Black,2,1160,15,1972,Martapura
+763,12/16/2025,Cherie Brolly,OnePlus 12,Leather,3,733,18,1803.18,Talalora
+764,2/14/2026,Sherry Dach,Samsung S24,Wood,2,797,10,1434.6,Hedi
+765,1/22/2024,Vincenty Peperell,OnePlus 12,Wood,1,717,0,717,Songkhla
+766,4/21/2025,Nancee Rayburn,iPhone 15,Wood,3,592,2,1740.48,Picoto
+767,5/23/2024,Nolan Bayfield,iPhone 14,Marble,2,1019,18,1671.16,Garden Grove
+768,12/5/2025,Rey Malins,Samsung S24,Wood,1,1064,12,936.32,Marsaxlokk
+769,5/17/2025,Randolph Wharby,OnePlus 12,Marble,2,1087,19,1760.94,Hengliang
+770,5/24/2025,Ivan Gilleon,iPhone 14,Carbon Fiber,1,620,2,607.6,Kansas City
+771,4/15/2024,Cari Jeens,PS5,Matte Black,2,567,2,1111.32,Zhangbagou
+772,9/23/2024,Price Alexsandrov,MacBook Air M2,Leather,3,857,9,2339.61,Dob
+773,3/9/2024,Vere Pentycross,Samsung S24,Matte Black,1,899,19,728.19,Tabuc Pontevedra
+774,7/12/2025,Hedwig McGreil,iPhone 15,Marble,2,833,13,1449.42,Alexandria
+775,3/4/2025,Rubin Bailiss,iPhone 14,Stone,2,1139,17,1890.74,Jiaozhou
+776,9/8/2025,Quentin Hitscher,OnePlus 12,Marble,1,1023,3,992.31,Tzaneen
+777,3/31/2025,Eldin Chalker,Samsung S24,Leather,1,1087,4,1043.52,Obispos
+778,2/13/2024,Jarrid Trematick,iPhone 14,Marble,3,950,2,2793,Severo-Zadonsk
+779,6/9/2024,Alissa Gunthorp,iPhone 14,Leather,3,615,1,1826.55,La Falda
+780,9/28/2025,Allistir Clancy,PS5,Matte Black,3,578,15,1473.9,Buckland
+781,8/18/2025,Rycca Gronno,OnePlus 12,Carbon Fiber,3,533,8,1471.08,Helsingborg
+782,10/1/2024,Lucais Whittet,PS5,Marble,1,598,13,520.26,Kalemie
+783,4/25/2024,Tirrell Snell,PS5,Matte Black,2,840,7,1562.4,Komletinci
+784,9/16/2024,Llewellyn Hendonson,PS5,Stone,2,653,15,1110.1,Svoboda nad Úpou
+785,3/18/2025,Malcolm Riquet,OnePlus 12,Wood,1,948,10,853.2,Jinan
+786,7/9/2024,Marybeth Eason,OnePlus 12,Carbon Fiber,1,799,18,655.18,Agusan
+787,1/24/2024,Vanna Boatwright,Samsung S24,Stone,1,800,8,736,Malanów
+788,5/28/2024,Wain Lawrey,PS5,Leather,3,521,11,1391.07,A’ershan
+789,12/14/2025,Javier Stennine,PS5,Matte Black,2,672,17,1115.52,Chambellan
+790,2/3/2026,Horst Jonuzi,iPhone 15,Carbon Fiber,1,1011,9,920.01,Yejia
+791,8/5/2024,Veronike Fealty,iPhone 15,Leather,2,976,13,1698.24,Tapera
+792,2/10/2024,Cointon Easterby,MacBook Air M2,Carbon Fiber,2,898,12,1580.48,Padre Bernardo
+793,12/31/2024,Vaclav Viccary,iPhone 15,Carbon Fiber,1,1137,9,1034.67,Cambebba
+794,7/10/2025,Nancy Bartosch,Samsung S24,Marble,1,1112,10,1000.8,San Rafael Abajo
+795,3/15/2024,Josee Peplay,iPhone 14,Stone,2,1182,10,2127.6,Manlucahoc
+796,5/4/2024,Shelden Volage,iPhone 14,Carbon Fiber,2,721,20,1153.6,Dežanovac
+797,12/22/2025,Elfie Garrison,OnePlus 12,Wood,3,812,4,2338.56,Ciénaga de Oro
+798,7/29/2025,Tomaso Stephenson,OnePlus 12,Stone,1,801,8,736.92,Bay-ang
+799,9/14/2024,Rourke Verbrugghen,iPhone 15,Marble,1,620,8,570.4,San Guillermo
+800,8/24/2025,Raf Brimblecomb,OnePlus 12,Wood,3,915,3,2662.65,Dębowiec
+801,3/22/2024,Kimbell Jennings,iPhone 15,Wood,2,800,15,1360,Al Manshāh
+802,4/4/2024,Adair Harwick,iPhone 15,Stone,3,1166,11,3113.22,Fenlu
+803,12/12/2025,Cissiee Catcheside,OnePlus 12,Stone,3,501,7,1397.79,Calais
+804,6/1/2025,Latrina Gilbane,iPhone 14,Stone,2,656,18,1075.84,Malabonot
+805,4/11/2025,Emlynn Henriquet,Samsung S24,Matte Black,1,626,4,600.96,Tozeur
+806,4/27/2025,Ali Vaud,MacBook Air M2,Wood,1,534,11,475.26,Pedro Juan Caballero
+807,5/22/2025,Valene Goscomb,OnePlus 12,Marble,2,952,1,1884.96,Parbatipur
+808,1/16/2026,Mylo Quirke,OnePlus 12,Leather,1,702,10,631.8,Leipzig
+809,7/18/2024,Vincenty Cholonin,OnePlus 12,Carbon Fiber,1,1019,4,978.24,Bendan
+810,4/5/2025,Ailbert Palek,OnePlus 12,Matte Black,1,624,12,549.12,Dengfang
+811,7/20/2025,Trefor Piolli,OnePlus 12,Stone,3,1127,15,2873.85,Khulna
+812,3/3/2024,Wood Newlove,MacBook Air M2,Leather,2,994,19,1610.28,Mikhaylov
+813,4/8/2025,Pascale Cowill,Samsung S24,Matte Black,3,707,16,1781.64,Seke
+814,6/28/2024,Nonnah Nudde,Samsung S24,Leather,3,768,14,1981.44,Dokri
+815,6/3/2025,Shaylyn Banting,MacBook Air M2,Carbon Fiber,1,950,20,760,Las Breñas
+816,4/20/2024,Clemmie Feasley,OnePlus 12,Carbon Fiber,2,916,7,1703.76,Tissa
+817,10/31/2025,Mordecai Lorrimer,Samsung S24,Marble,2,1067,13,1856.58,Palmar de Varela
+818,10/31/2024,Dukie Ditzel,Samsung S24,Marble,2,1127,18,1848.28,Moita da Roda
+819,5/19/2025,Anton Thurstan,MacBook Air M2,Carbon Fiber,3,539,3,1568.49,Dumaguil
+820,9/6/2024,Jonathan Tomes,iPhone 14,Stone,1,988,17,820.04,Bijela
+821,12/21/2024,Kennan Thirsk,MacBook Air M2,Marble,2,505,16,848.4,Qarah Bāgh
+822,3/2/2025,Warde Truitt,PS5,Carbon Fiber,2,826,11,1470.28,Nam Som
+823,3/12/2025,Nathan Coldwell,OnePlus 12,Leather,2,703,16,1181.04,Kobiernice
+824,5/29/2024,Nelle Paffett,iPhone 15,Carbon Fiber,2,570,16,957.6,Weifen
+825,2/2/2026,Anne-corinne Hullin,OnePlus 12,Carbon Fiber,2,985,3,1910.9,Muang Xay
+826,11/22/2025,Isac Leatham,Samsung S24,Stone,1,848,6,797.12,Palalang
+827,3/10/2024,Leesa Lenchenko,PS5,Stone,2,1112,0,2224,Pirapora
+828,1/5/2026,Vin Shingler,iPhone 15,Carbon Fiber,2,1136,10,2044.8,Bulqizë
+829,6/25/2025,Georgine Short,iPhone 14,Matte Black,3,945,8,2608.2,Tarub
+830,5/14/2025,Adelaide Dan,MacBook Air M2,Marble,3,881,10,2378.7,Pasirmadang
+831,9/4/2025,Zacharias Tythacott,iPhone 14,Matte Black,1,870,20,696,Zhaojia
+832,12/14/2024,Donnajean McKinnell,Samsung S24,Marble,1,669,3,648.93,Dong Charoen
+833,11/10/2025,Pat Tethcote,iPhone 14,Leather,1,903,8,830.76,San Nicolás
+834,1/10/2026,Nannie Calow,MacBook Air M2,Leather,2,786,10,1414.8,Floreşti
+835,12/10/2024,Taffy Sommerville,MacBook Air M2,Wood,1,798,16,670.32,Beilun
+836,11/16/2025,Christoffer Poon,PS5,Matte Black,2,862,1,1706.76,Koszęcin
+837,7/23/2024,Babara Mirralls,iPhone 14,Matte Black,3,886,0,2658,Charlotte
+838,6/6/2025,Rhodia Jennemann,MacBook Air M2,Wood,3,929,13,2424.69,Kozel’shchyna
+839,12/15/2024,Hamil Monro,PS5,Leather,2,1186,6,2229.68,Jian’ou
+840,8/21/2024,Gwyneth McWhannel,MacBook Air M2,Stone,2,537,14,923.64,Buyant
+841,6/28/2024,Adelina Bacop,iPhone 14,Carbon Fiber,2,506,11,900.68,Wengyang
+842,6/10/2024,Sanson McPherson,iPhone 14,Carbon Fiber,3,939,6,2647.98,Luxor
+843,2/2/2024,Jed Pendrick,Samsung S24,Matte Black,3,903,5,2573.55,Yanji
+844,10/20/2024,Martguerita Huxster,iPhone 15,Carbon Fiber,1,1107,4,1062.72,Kičevo
+845,5/28/2024,Montgomery Sallter,MacBook Air M2,Marble,1,922,10,829.8,Cẩm Phả Mines
+846,1/8/2026,Helge Dikels,Samsung S24,Wood,3,1139,10,3075.3,Quintã
+847,11/7/2025,Frasier Staines,OnePlus 12,Leather,2,1052,18,1725.28,Kalidung
+848,3/15/2024,Hanson Assiratti,Samsung S24,Stone,2,1034,18,1695.76,Kỳ Anh
+849,10/22/2024,Maritsa Guilloneau,MacBook Air M2,Stone,3,956,6,2695.92,Ciracap
+850,10/2/2025,Amye Silbert,PS5,Carbon Fiber,3,502,6,1415.64,Boundiali
+851,1/17/2024,Jabez Steanyng,PS5,Stone,3,841,18,2068.86,Nuyno
+852,5/18/2024,Cathyleen Fallowes,iPhone 14,Stone,2,1148,8,2112.32,Los Guayos
+853,1/8/2025,Bibi Kochl,MacBook Air M2,Stone,1,746,15,634.1,Catarina
+854,8/9/2025,Olivero Gabbotts,iPhone 14,Leather,1,593,14,509.98,Ciawitali
+855,1/9/2026,Barbey Appleyard,OnePlus 12,Marble,3,558,14,1439.64,Mełgiew
+856,6/6/2025,Vivien Ankers,OnePlus 12,Marble,1,955,7,888.15,Bayabas
+857,3/24/2024,Quillan Wink,iPhone 14,Matte Black,3,553,7,1542.87,Cagliari
+858,12/4/2024,Dolf Walewski,iPhone 15,Stone,3,1188,20,2851.2,Laojie
+859,10/21/2024,Aile Siddele,OnePlus 12,Stone,3,668,17,1663.32,Xuri
+860,4/18/2024,Lacy Clapson,Samsung S24,Wood,1,798,19,646.38,Baishi
+861,2/16/2026,Thorvald Bust,Samsung S24,Marble,3,1094,8,3019.44,Jindong
+862,5/16/2025,Waverley Bellamy,PS5,Matte Black,2,887,0,1774,Siquisique
+863,9/23/2025,Rollins Hassent,OnePlus 12,Leather,2,1059,6,1990.92,Alabug
+864,2/2/2026,Bertrand Downe,iPhone 14,Wood,3,1199,5,3417.15,Campo Alegre
+865,9/8/2024,Libbey Willimott,iPhone 14,Carbon Fiber,2,636,2,1246.56,Baiyang
+866,11/24/2024,Arleyne Bowmaker,iPhone 15,Leather,3,608,9,1659.84,A’ershan
+867,5/27/2024,Emmaline Renvoys,MacBook Air M2,Stone,2,881,6,1656.28,La Paz
+868,12/30/2024,Feodora Judson,iPhone 15,Stone,1,581,14,499.66,Minante Segundo
+869,12/6/2024,Nowell Iorizzi,Samsung S24,Stone,2,794,16,1333.92,Příbor
+870,1/16/2024,Shermy Follett,MacBook Air M2,Stone,3,949,18,2334.54,Obihiro
+871,8/28/2024,Hughie Heyward,OnePlus 12,Carbon Fiber,2,977,5,1856.3,Alofi
+872,4/9/2024,Renard Kopelman,OnePlus 12,Leather,3,749,20,1797.6,Lancang
+873,12/7/2025,Kaela Bouskill,iPhone 14,Stone,2,1121,18,1838.44,Castro
+874,2/15/2024,Paquito Finney,PS5,Wood,3,1032,20,2476.8,Yaroslavl
+875,5/16/2025,Harris Trazzi,iPhone 14,Stone,1,710,5,674.5,Koundara
+876,1/28/2024,Lyman Scamal,Samsung S24,Matte Black,1,695,13,604.65,Lazaro Cardenas
+877,6/23/2024,Chilton Reddish,OnePlus 12,Wood,1,620,15,527,Saint-Laurent-du-Var
+878,5/1/2025,Wallache Argente,Samsung S24,Wood,1,1145,3,1110.65,Dado
+879,6/26/2025,Tuck Found,PS5,Wood,3,1014,2,2981.16,Imielin
+880,2/13/2025,Oswald Sorrell,PS5,Stone,1,1022,20,817.6,Siraway
+881,6/21/2025,Rosaleen Ferras,Samsung S24,Stone,1,905,13,787.35,Uruzgān
+882,12/21/2024,Cosimo Roseman,PS5,Marble,2,845,0,1690,Datartua
+883,2/3/2025,Cristabel Binny,iPhone 15,Carbon Fiber,2,621,8,1142.64,Kowale Oleckie
+884,7/12/2024,Karlis Sunnucks,PS5,Wood,2,1035,3,2007.9,Ostrowite
+885,3/1/2024,Hanson Jime,OnePlus 12,Stone,3,829,9,2263.17,Buenaventura
+886,7/29/2025,Garrard Hylton,iPhone 15,Matte Black,1,856,4,821.76,Velyka Mykhaylivka
+887,8/18/2025,Parrnell Jacquemy,PS5,Wood,2,613,0,1226,Luoxi
+888,1/8/2024,Tyrone O'Carney,iPhone 15,Matte Black,2,869,17,1442.54,Mahuta
+889,12/23/2025,Sigfrid Cottisford,MacBook Air M2,Leather,2,893,16,1500.24,Arcueil
+890,2/14/2025,Etta Cowan,PS5,Wood,2,900,12,1584,Kościerzyna
+891,7/23/2025,Jeremy Oddie,Samsung S24,Stone,2,1192,9,2169.44,Valence
+892,5/5/2025,Damon Arnet,iPhone 14,Stone,1,905,10,814.5,Végueta
+893,2/16/2024,Robena Povele,PS5,Wood,3,886,10,2392.2,Barotac Nuevo
+894,6/27/2025,Cesya Fetherston,PS5,Carbon Fiber,3,769,15,1960.95,Alabat
+895,1/30/2025,Russell Trask,MacBook Air M2,Matte Black,1,987,15,838.95,Sukaraja
+896,2/8/2024,Terrance Eyckel,Samsung S24,Leather,3,565,14,1457.7,Ar Rudayyif
+897,7/16/2024,Gwenni Brodeau,iPhone 14,Matte Black,1,515,10,463.5,Sanhui
+898,2/22/2026,Darelle Connew,iPhone 15,Carbon Fiber,3,786,10,2122.2,Vale da Serra
+899,3/19/2025,Pall Isakowicz,iPhone 15,Stone,2,957,3,1856.58,Ratchaburi
+900,1/31/2025,Theresina Pantin,iPhone 14,Leather,1,726,9,660.66,Paojan
+901,5/10/2024,Anson Tyrrell,iPhone 15,Carbon Fiber,1,503,7,467.79,Mullovka
+902,5/18/2024,Roldan Kirstein,MacBook Air M2,Carbon Fiber,3,729,0,2187,Piojó
+903,8/9/2025,Maudie Burchmore,MacBook Air M2,Leather,3,803,18,1975.38,Milaor
+904,12/9/2024,Brook Danielsky,OnePlus 12,Stone,3,1011,11,2699.37,Masindi
+905,10/18/2024,Agnes O' Connell,OnePlus 12,Wood,3,934,11,2493.78,Garisul
+906,3/26/2025,Wandie Bruntjen,MacBook Air M2,Stone,1,841,18,689.62,Dongxi
+907,6/18/2025,Aurelia Wright,Samsung S24,Marble,1,958,18,785.56,Bojonggenteng
+908,11/30/2025,Frazier Stanhope,MacBook Air M2,Carbon Fiber,3,753,18,1852.38,Osa
+909,1/4/2026,Jandy Pioch,Samsung S24,Carbon Fiber,2,837,10,1506.6,Liantan
+910,4/18/2024,Maddy Cussons,iPhone 14,Wood,3,1073,1,3186.81,Dois Vizinhos
+911,10/27/2024,Raine Calendar,iPhone 14,Marble,3,845,14,2180.1,El Rosario
+912,11/12/2025,Cherey Stairmand,OnePlus 12,Carbon Fiber,1,733,4,703.68,Brudzew
+913,6/9/2024,Frans Spinley,iPhone 15,Matte Black,1,520,17,431.6,Arnelas
+914,3/26/2025,Anya Miranda,iPhone 15,Stone,2,1009,7,1876.74,Tilcara
+915,2/2/2026,Theresina Skeemor,iPhone 14,Wood,1,1148,18,941.36,Beberon
+916,10/28/2024,Meggie Fuchs,MacBook Air M2,Wood,3,859,6,2422.38,Napoli
+917,2/17/2026,Stephi Dressel,MacBook Air M2,Carbon Fiber,1,510,5,484.5,Tabatinga
+918,1/20/2026,Gates Elger,iPhone 15,Matte Black,1,937,13,815.19,Velyki Mezhyrichi
+919,2/1/2025,Arabela Taffie,Samsung S24,Leather,1,1184,15,1006.4,Kobylanka
+920,4/21/2024,Heda Coyett,Samsung S24,Matte Black,3,961,20,2306.4,Rongxiang
+921,10/5/2024,Kort Cazin,MacBook Air M2,Carbon Fiber,1,542,16,455.28,Klyuchevsk
+922,8/28/2024,Farrah Bason,iPhone 15,Stone,3,598,18,1471.08,Melaka
+923,5/23/2024,Ezmeralda Hatchman,Samsung S24,Stone,2,672,15,1142.4,Izingolweni
+924,1/4/2025,Baxie Stilldale,iPhone 15,Matte Black,1,760,6,714.4,Zadawa
+925,6/11/2025,Thom Branch,iPhone 14,Marble,2,1013,15,1722.1,Tadotsu
+926,9/5/2024,Rourke Sivior,Samsung S24,Stone,2,1034,5,1964.6,Changfu
+927,5/16/2024,Lincoln Folshom,iPhone 15,Marble,3,502,13,1310.22,Manding
+928,5/9/2024,Krissie Waud,PS5,Carbon Fiber,2,1123,14,1931.56,Luxi
+929,8/11/2024,Wendy Newbigging,PS5,Carbon Fiber,1,769,9,699.79,Macon
+930,10/5/2025,Felisha Clineck,MacBook Air M2,Stone,1,774,9,704.34,Mariestad
+931,4/2/2024,Emera Lowth,Samsung S24,Matte Black,2,523,12,920.48,Nanlü
+932,6/25/2024,Kurt Thewles,MacBook Air M2,Wood,3,1139,20,2733.6,Boulaouane
+933,4/29/2024,Maxine Fike,PS5,Wood,2,977,17,1621.82,Maji
+934,11/7/2025,Fulvia Coleiro,MacBook Air M2,Marble,3,526,15,1341.3,Yazd
+935,10/16/2025,Arden Steward,PS5,Stone,1,1093,14,939.98,Nagu
+936,2/10/2024,Rudy Becket,PS5,Leather,1,831,12,731.28,Klina
+937,6/28/2025,Janina Goom,iPhone 14,Carbon Fiber,1,1132,18,928.24,Qiewa
+938,1/9/2025,Gretel Reason,Samsung S24,Marble,1,1083,20,866.4,Pucallpa
+939,2/28/2025,Juliana Ochterlonie,MacBook Air M2,Leather,2,694,4,1332.48,Staryy Dobrotvir
+940,3/30/2025,Mathew Kneebone,iPhone 14,Carbon Fiber,2,923,18,1513.72,Jacksonville
+941,9/3/2025,Tabbitha Watson-Brown,iPhone 14,Marble,2,518,3,1004.92,Bol’shoye Skuratovo
+942,11/1/2024,Tiffi Charte,iPhone 15,Wood,3,796,13,2077.56,Novopokrovskaya
+943,1/25/2026,Emerson Maffetti,Samsung S24,Leather,3,746,18,1835.16,Aime
+944,12/12/2024,Kaile Bursell,MacBook Air M2,Leather,2,812,7,1510.32,Concepcion
+945,8/14/2025,Hilliary Stowers,Samsung S24,Matte Black,3,576,4,1658.88,Hushi
+946,1/28/2024,Putnam Erdis,iPhone 14,Stone,3,1196,4,3444.48,Jaguarão
+947,6/27/2024,Elie Ollington,Samsung S24,Wood,2,993,20,1588.8,Kolpny
+948,7/3/2025,Isidro Cawkwell,MacBook Air M2,Carbon Fiber,1,1129,1,1117.71,Caitang
+949,9/15/2025,Francisco Twelftree,iPhone 15,Leather,2,711,5,1350.9,Askaniya Nova
+950,2/14/2025,Mohammed Fortye,iPhone 14,Marble,2,512,4,983.04,Pilcomay
+951,2/25/2025,Mitch Bowmen,OnePlus 12,Leather,3,666,8,1838.16,Áno Merá
+952,12/25/2024,Noreen Marxsen,iPhone 14,Marble,1,1071,7,996.03,Lindavista
+953,6/27/2025,Richmond Brizland,iPhone 15,Leather,2,688,15,1169.6,Magaria
+954,4/8/2024,Godfree Fuchs,Samsung S24,Stone,3,633,10,1709.1,Ozerki
+955,4/1/2024,Gerry McKinna,iPhone 15,Marble,3,1138,0,3414,Norberg
+956,8/10/2024,Cordelia Craisford,iPhone 15,Wood,3,784,13,2046.24,Wonoharjo
+957,1/7/2024,Karalynn Driscoll,iPhone 14,Wood,2,546,10,982.8,La Libertad
+958,1/17/2025,Nananne Lincey,iPhone 15,Leather,1,1042,7,969.06,Celendín
+959,1/7/2025,Amabel Alstead,MacBook Air M2,Wood,2,573,9,1042.86,Yantang
+960,5/11/2024,Amelina Bridge,PS5,Matte Black,1,822,7,764.46,Seattle
+961,5/31/2024,Melita Charleston,MacBook Air M2,Stone,2,507,1,1003.86,Hostomice
+962,2/11/2025,Park Pimley,Samsung S24,Carbon Fiber,3,1172,8,3234.72,Youxi Chengguanzhen
+963,7/24/2024,Reine Assinder,Samsung S24,Matte Black,1,588,9,535.08,Huxi
+964,3/5/2024,Terrie MacCallam,iPhone 15,Matte Black,2,1023,13,1780.02,Mampong
+965,2/4/2025,Huberto Dashkov,iPhone 15,Marble,1,883,5,838.85,Petukhovo
+966,3/11/2025,Pippo Farrier,MacBook Air M2,Leather,3,797,0,2391,Binlod
+967,11/7/2024,Ingaborg McJury,iPhone 14,Leather,2,675,6,1269,Narva
+968,6/20/2024,Neville Carneck,PS5,Wood,2,922,14,1585.84,Saýat
+969,4/4/2025,Philippine Ocklin,OnePlus 12,Wood,3,723,12,1908.72,Neuss
+970,6/21/2025,Enrichetta Kewzick,Samsung S24,Matte Black,2,655,12,1152.8,Sosnovka
+971,4/27/2024,Gray Cornuau,PS5,Marble,1,1155,16,970.2,Toulon
+972,3/3/2024,Jedd Lethby,iPhone 14,Wood,2,615,8,1131.6,Weekaka
+973,2/13/2025,Sapphire Cinnamond,PS5,Carbon Fiber,3,552,9,1506.96,Wangcungang
+974,1/9/2024,Benita Lecount,OnePlus 12,Wood,3,718,15,1830.9,Koina
+975,11/30/2025,Erv Ayre,PS5,Carbon Fiber,3,941,1,2794.77,Zhouhe
+976,11/30/2025,Enrico Gerling,iPhone 15,Carbon Fiber,3,1171,18,2880.66,Belica
+977,7/19/2025,Cicely Banbrook,iPhone 14,Stone,1,779,12,685.52,Novo Horizonte
+978,12/31/2025,Teresita Terzza,iPhone 14,Carbon Fiber,1,892,14,767.12,Eastern Suburbs Mc
+979,6/23/2024,Bernete Jatczak,PS5,Wood,1,668,2,654.64,Hazlov
+980,4/12/2025,Nev MacLucais,iPhone 14,Stone,1,945,3,916.65,Teodoro Sampaio
+981,6/8/2025,Sharron Winny,MacBook Air M2,Matte Black,1,835,8,768.2,Phu Kradueng
+982,1/30/2025,Vin Chatelot,OnePlus 12,Stone,3,745,10,2011.5,San Jose
+983,6/15/2025,Lynnett Ingram,MacBook Air M2,Marble,1,916,17,760.28,Magangué
+984,4/30/2025,Kit Bloodworth,OnePlus 12,Marble,1,1133,1,1121.67,Bombon
+985,1/24/2026,Iago Sommerton,MacBook Air M2,Stone,3,637,16,1605.24,Kasungu
+986,9/24/2025,Ally Plimmer,OnePlus 12,Marble,3,667,4,1920.96,Biyan
+987,2/27/2025,Mathias Braunstein,OnePlus 12,Matte Black,1,724,20,579.2,Knivsta
+988,5/5/2025,Jordan Prout,iPhone 15,Carbon Fiber,2,943,15,1603.1,Sławatycze
+989,8/26/2024,Carlen Cheshir,MacBook Air M2,Marble,1,829,2,812.42,Smolyaninovo
+990,1/28/2025,Dana Fealty,MacBook Air M2,Leather,3,1041,10,2810.7,Klana
+991,11/14/2024,Anastasia Klasen,iPhone 15,Stone,3,688,0,2064,Sahnaiya
+992,10/11/2024,Cassandry Cripwell,iPhone 15,Stone,1,967,16,812.28,Xiaruyue
+993,5/18/2024,Hyacinthie Loding,Samsung S24,Leather,1,534,4,512.64,Bulangan
+994,6/23/2025,Currey Dykas,MacBook Air M2,Carbon Fiber,3,996,15,2539.8,Shalinskoye
+995,12/27/2025,Alana Penella,Samsung S24,Stone,3,870,19,2114.1,Mirkovci
+996,11/26/2025,Ekaterina Hallet,iPhone 15,Marble,1,692,20,553.6,Jiufeng
+997,4/18/2025,Gertie Cockshut,iPhone 14,Leather,1,1189,1,1177.11,Baoji
+998,2/18/2024,Janella Warwicker,iPhone 15,Leather,2,789,13,1372.86,Shūkat aş Şūfī
+999,10/21/2024,Christabel Shellshear,OnePlus 12,Leather,1,1088,14,935.68,Lysyanka
+1000,1/26/2026,Lorettalorna Snasdell,OnePlus 12,Carbon Fiber,1,844,10,759.6,Kuching
